@@ -1,0 +1,47 @@
+.arvan-cloud-server-stats { margin: 0 0 13px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.arvan-cloud-server-stats > article { min-width: 0; min-height: 68px; padding: 12px; display: flex; align-items: center; gap: 10px; border: 1px solid #e4e3df; border-radius: 7px; background: #fff; }
+.arvan-cloud-server-stat-icon { width: 30px; height: 30px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e6e5e1; border-radius: 7px; color: #5e5d57; background: #fafaf8; }
+.arvan-cloud-server-stats > article > div { min-width: 0; display: grid; gap: 3px; }
+.arvan-cloud-server-stats strong { color: #292926; font-size: 18px; font-weight: 600; line-height: 1; }
+.arvan-cloud-server-stats small { color: #777671; font-size: 10px; }
+.arvan-cloud-server-list-panel { margin-bottom: 12px; }
+.arvan-cloud-server-search-input { height: 31px; padding: 0 8px; display: flex; align-items: center; gap: 6px; border: 1px solid #d9d8d3; border-radius: 5px; color: #888780; background: #fff; }
+.arvan-cloud-server-search-input:focus-within { border-color: #55544f; box-shadow: 0 0 0 2px #19191810; }
+.arvan-cloud-server-search-input input { width: 100%; min-width: 0; height: 28px; padding: 0; border: 0; outline: 0; color: #34332f; background: transparent; font-size: 11px; }
+.arvan-cloud-server-search-input input:focus { box-shadow: none; }
+.arvan-cloud-server-table-wrap { width: 100%; overflow-x: auto; }
+.arvan-cloud-server-table { min-width: 970px; text-align: left; }
+.arvan-cloud-server-table th, .arvan-cloud-server-table td { text-align: left; vertical-align: middle; }
+.arvan-cloud-server-table tbody tr.is-expanded { background: #fafaf8; }
+.arvan-cloud-server-table td:first-child { padding-left: 14px; }
+.arvan-cloud-server-name-cell { min-width: 150px; }
+.arvan-cloud-server-name-cell > strong { max-width: 200px; overflow: hidden; display: block; color: #34332f; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.arvan-cloud-server-name-cell > small, .arvan-cloud-server-account { max-width: 190px; margin-top: 4px; overflow: hidden; display: block; color: #898881; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.arvan-cloud-server-status { max-width: 130px; padding: 4px 7px; overflow: hidden; display: inline-flex; align-items: center; gap: 5px; border: 1px solid #e8e7e3; border-radius: 4px; color: #696861; background: #fafaf8; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.arvan-cloud-server-status i { width: 5px; height: 5px; flex: 0 0 auto; border-radius: 50%; background: #999890; }
+.arvan-cloud-server-status.is-good { border-color: #d7e7dc; color: #386f50; background: #f4faf5; }
+.arvan-cloud-server-status.is-good i { background: #4b9a68; }
+.arvan-cloud-server-status.is-muted { color: #777671; }
+.arvan-cloud-server-region { display: block; color: #45443f; font-size: 10px; font-weight: 600; }
+.arvan-cloud-server-resources { min-width: 118px; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 3px 7px; color: #55544f; font-size: 9px; }
+.arvan-cloud-server-resources span { display: inline-flex; align-items: baseline; gap: 3px; white-space: nowrap; }
+.arvan-cloud-server-resources b { color: #888780; font-size: 8px; font-weight: 500; }
+.arvan-cloud-server-unknown, .arvan-cloud-server-image { max-width: 150px; overflow: hidden; display: block; color: #55544f; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.arvan-cloud-server-ips { max-width: 155px; overflow: hidden; display: block; color: #55544f; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.arvan-cloud-server-detail-row > td { padding: 0 !important; border-top: 0 !important; background: #fafaf8; }
+.arvan-cloud-server-detail-grid { padding: 13px 15px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.arvan-cloud-server-detail-item { min-width: 0; padding: 8px; border: 1px solid #e8e7e3; border-radius: 5px; background: #fff; }
+.arvan-cloud-server-detail-item dt { margin-bottom: 4px; color: #777671; font-size: 9px; text-transform: capitalize; }
+.arvan-cloud-server-detail-item dd { max-height: 130px; overflow: auto; color: #34332f; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 9px; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-wrap; }
+.arvan-cloud-server-detail-state { min-height: 66px; padding: 12px 15px; display: flex; align-items: center; color: #777671; font-size: 10px; }
+.arvan-cloud-server-detail-state.is-error { gap: 7px; color: #9b5b28; }
+.arvan-cloud-server-detail-state.is-error svg { flex: 0 0 auto; }
+@media (max-width: 760px) {
+  .arvan-cloud-server-stats { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+  .arvan-cloud-server-stats > article { min-height: 58px; }
+  .arvan-cloud-server-detail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .arvan-cloud-server-search-input { width: 100%; }
+  .arvan-cloud-server-detail-grid { grid-template-columns: minmax(0, 1fr); }
+}

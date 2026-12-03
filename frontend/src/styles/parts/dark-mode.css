@@ -1,0 +1,38 @@
+/*
+ * Dark theme. Most dark colors are generated from the light stylesheets by
+ * build/postcss-dark-theme.js; this file holds the shared palette tokens and the
+ * few rules that need a hand-picked result. Every selector here must start with
+ * html[data-theme="dark"] so the generator leaves it alone.
+ */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --dark-canvas: #0a0e13;
+  --dark-surface: #131a23;
+  --dark-raised: #19212c;
+  --dark-line: #283342;
+  --dark-text: #f4f7fb;
+  --dark-muted: #aab6c4;
+  --dark-turquoise: #22d3ee;
+  --dark-turquoise-text: #67e8f9;
+  --dark-success: #2dd4bf;
+  --dark-yellow: #facc15;
+  --dark-red: #f43f5e;
+  background: var(--dark-canvas);
+}
+
+html[data-theme="dark"] .app-shell { color-scheme: dark; }
+html[data-theme="dark"] ::selection { color: #03141a; background: var(--dark-turquoise); }
+html[data-theme="dark"] :is(button, input, select, textarea, a):focus-visible { outline-color: var(--dark-turquoise); }
+
+html[data-theme="dark"] .sidebar-nav-item-selected { color: var(--dark-turquoise-text); background: rgb(34 211 238 / 12%); }
+html[data-theme="dark"] .sidebar-nav-item-selected svg { color: var(--dark-turquoise); }
+
+/* Dashboard: elevated usage and the attention card are turquoise; critical usage stays red. */
+html[data-theme="dark"] .dashboard-metric-warning > span { color: var(--dark-turquoise-text); }
+html[data-theme="dark"] .dashboard-metric-warning > i > b { background: var(--dark-turquoise); }
+html[data-theme="dark"] .dashboard-summary-card-attention .dashboard-summary-icon { border-color: rgb(34 211 238 / 40%); color: var(--dark-turquoise); background: rgb(34 211 238 / 13%); }
+
+/* Healthy states: white label and icon on a green fill. */
+html[data-theme="dark"] .dashboard-status-online { color: #fff; background: rgb(45 212 191 / 30%); }
+html[data-theme="dark"] .dashboard-status-online i { background: #fff; }
+html[data-theme="dark"] .dashboard-summary-card-online .dashboard-summary-icon { border-color: rgb(45 212 191 / 50%); color: #fff; background: rgb(45 212 191 / 30%); }

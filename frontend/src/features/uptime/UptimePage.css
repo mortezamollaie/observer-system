@@ -1,0 +1,80 @@
+.uptime-page { padding-top: 30px; }
+.uptime-page-heading { margin-bottom: 18px; align-items: center; }
+.uptime-page-actions { display: flex; justify-content: flex-end; align-items: center; gap: 14px; }
+.uptime-refresh-note { padding-bottom: 2px; display: inline-flex; align-items: center; gap: 6px; color: #777670; font-size: 11px; white-space: nowrap; }
+.uptime-refresh-note svg { color: #5976c8; }
+.uptime-create-form { margin-bottom: 17px; padding: 13px; display: grid; grid-template-columns: minmax(150px, .75fr) minmax(260px, 1.6fr) auto; align-items: end; gap: 10px; border: 1px solid #e3e2de; border-radius: 8px; background: #fff; }
+.uptime-create-form.uptime-create-form-page { width: 100%; max-width: none; margin-bottom: 0; padding: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 16px; }
+.uptime-field { min-width: 0; display: grid; gap: 5px; color: #4c4b46; font-size: 11px; font-weight: 600; }
+.uptime-field input { width: 100%; height: 36px; min-width: 0; padding: 0 10px; border: 1px solid #deddd8; border-radius: 5px; outline: none; color: #292926; background: #fff; font-size: 12px; transition: border-color 140ms ease, box-shadow 140ms ease; }
+.uptime-field input::placeholder { color: #888780; opacity: 1; }
+.uptime-field input:hover { border-color: #bdbbb4; }
+.uptime-field input:focus-visible { border-color: #6482dc; box-shadow: 0 0 0 3px #2857df16; }
+.uptime-add-button { height: 36px; padding: 0 12px; display: inline-flex; justify-content: center; align-items: center; gap: 6px; border: 1px solid #242421; border-radius: 5px; color: #fff; background: #242421; font-size: 11px; font-weight: 600; transition: background-color 140ms ease, border-color 140ms ease, opacity 140ms ease; }
+.uptime-page-actions .uptime-add-button { flex: 0 0 auto; }
+.uptime-create-form-page .uptime-add-button { width: max-content; min-width: 120px; grid-column: 1 / -1; justify-self: end; }
+.uptime-add-button:hover:not(:disabled) { border-color: #45443f; background: #45443f; }
+.uptime-add-button:focus-visible, .uptime-delete-button:focus-visible { outline: 2px solid #6482dc; outline-offset: 2px; }
+.uptime-add-button:disabled { opacity: .55; cursor: wait; }
+.uptime-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 12px; }
+.uptime-monitor { min-width: 0; padding: 14px; border: 1px solid #e3e2de; border-radius: 8px; background: #fff; }
+.uptime-monitor-heading { min-width: 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.uptime-monitor-identity { min-width: 0; display: flex; align-items: flex-start; gap: 8px; }
+.uptime-percentage { min-width: 66px; min-height: 26px; padding: 0 8px; flex: 0 0 auto; display: inline-flex; justify-content: center; align-items: center; border-radius: 999px; font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.uptime-percentage-good { color: #215d3b; background: #e4f3e8; }
+.uptime-percentage-warning { color: #775512; background: #fbf1d6; }
+.uptime-percentage-bad { color: #922e28; background: #f7e4e1; }
+.uptime-monitor-name-wrap { min-width: 0; padding-top: 2px; }
+.uptime-monitor-name-wrap h2 { overflow: hidden; color: #292926; font-size: 13px; font-weight: 600; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
+.uptime-monitor-name-wrap a { max-width: 100%; margin-top: 3px; display: inline-flex; align-items: center; gap: 3px; overflow: hidden; color: #696862; font-size: 10px; line-height: 1.35; text-decoration: none; text-overflow: ellipsis; white-space: nowrap; }
+.uptime-monitor-name-wrap a:hover { color: #2857df; text-decoration: underline; text-underline-offset: 2px; }
+.uptime-monitor-name-wrap a svg { flex: 0 0 auto; }
+.uptime-delete-button { width: 28px; height: 28px; flex: 0 0 auto; display: inline-grid; place-items: center; border: 1px solid transparent; border-radius: 5px; color: #83827b; background: transparent; transition: color 140ms ease, background-color 140ms ease, border-color 140ms ease; }
+.uptime-delete-button:hover { border-color: #f0d7d4; color: #a13a32; background: #fcf1ef; }
+.uptime-monitor-state { min-height: 25px; margin-top: 10px; display: flex; align-items: center; gap: 6px; color: #686762; font-size: 10px; }
+.uptime-state-dot { width: 6px; height: 6px; flex: 0 0 auto; border-radius: 50%; background: #aaa9a3; }
+.uptime-state-dot-fast { background: #54a66f; }
+.uptime-state-dot-steady { background: #d0a139; }
+.uptime-state-dot-slow { background: #d77b35; }
+.uptime-state-dot-very-slow { background: #a34b32; }
+.uptime-state-dot-down { background: #c34a45; }
+.uptime-monitor-state .uptime-http-code { margin-left: auto; }
+.uptime-latency, .uptime-http-code { color: #777670; font-variant-numeric: tabular-nums; }
+.uptime-history { min-height: 22px; margin-top: 10px; display: flex; align-items: stretch; gap: 3px; }
+.uptime-history-bar { min-width: 2px; min-height: 22px; flex: 1 1 0; border-radius: 999px; background: #e4f0e6; }
+.uptime-history-bar-fast { background: #75c989; }
+.uptime-history-bar-steady { background: #e4bd58; }
+.uptime-history-bar-slow { background: #e48a48; }
+.uptime-history-bar-very-slow { background: #bb6041; }
+.uptime-history-bar-down { background: #ca5150; }
+.uptime-history-bar-pending { background: #ededea; }
+.uptime-history-labels { margin-top: 5px; display: flex; justify-content: space-between; gap: 8px; color: #777670; font-size: 9px; font-variant-numeric: tabular-nums; }
+.uptime-empty-state { min-height: 180px; padding: 24px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 7px; border: 1px dashed #d8d7d1; border-radius: 8px; color: #686762; text-align: center; }
+.uptime-refresh-error { margin-bottom: 12px; padding: 8px 10px; border: 1px solid #e7c5c1; border-radius: 6px; color: #8d2922; background: #fff8f6; font-size: 11px; line-height: 1.45; }
+.uptime-empty-state strong { color: #393936; font-size: 13px; font-weight: 600; }
+.uptime-empty-state > span:last-child { max-width: 48ch; font-size: 11px; line-height: 1.5; }
+.uptime-empty-icon { width: 36px; height: 36px; margin-bottom: 2px; display: grid; place-items: center; border: 1px solid #e7e6e2; border-radius: 8px; color: #6379b2; background: #f4f6fb; }
+
+@media (max-width: 900px) {
+  .uptime-create-form { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+  .uptime-create-form.uptime-create-form-page { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .uptime-add-button { grid-column: 2; justify-self: end; }
+  .uptime-create-form-page .uptime-add-button { grid-column: 1 / -1; }
+}
+
+@media (max-width: 720px) {
+  .uptime-page-heading { align-items: flex-start; }
+  .uptime-refresh-note { display: none; }
+  .uptime-grid { grid-template-columns: minmax(0, 1fr); }
+  .uptime-create-form.uptime-create-form-page { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .uptime-page { padding-top: 24px; }
+  .uptime-create-form { grid-template-columns: minmax(0, 1fr); }
+  .uptime-add-button { grid-column: 1; justify-self: stretch; }
+  .uptime-create-form-page .uptime-add-button { width: 100%; }
+  .uptime-page-actions { gap: 0; }
+  .uptime-monitor { padding: 12px; }
+  .uptime-history { gap: 2px; }
+}

@@ -1,0 +1,158 @@
+# Optional build mirrors come from .env; the defaults use the official registries.
+x-backend-build: &backend-build
+  context: ./backend
+  args:
+    IMAGE_REGISTRY: ${IMAGE_REGISTRY:-docker.io/library}
+    PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.org/simple}
+    DEBIAN_MIRROR: ${DEBIAN_MIRROR:-}
+
+services:
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        IMAGE_REGISTRY: ${IMAGE_REGISTRY:-docker.io/library}
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmjs.org/}
+    ports:
+      - "${APP_BIND_HOST:-127.0.0.1}:${APP_PORT:-3000}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  backend:
+    build: *backend-build
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data/project-logos:/var/lib/observer/project-logos
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    depends_on:
+      project-media-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  project-media-init:
+    build: *backend-build
+    user: "0:0"
+    command: ["python", "-c", "import os; os.makedirs('/var/lib/observer/project-logos', exist_ok=True); os.chown('/var/lib/observer/project-logos', 10001, 10001); os.chmod('/var/lib/observer/project-logos', 0o750)"]
+    restart: "no"
+    volumes:
+      - ./data/project-logos:/var/lib/observer/project-logos
+
+  worker:
+    build: *backend-build
+    command: ["python", "-m", "app.workers.sync_worker"]
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  command-worker:
+    build: *backend-build
+    command: ["python", "-m", "app.workers.command_worker"]
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  vpn-worker:
+    build: *backend-build
+    command: ["python", "-m", "app.workers.vpn_worker"]
+    env_file:
+      - path: .env
+        required: false
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  telegram-worker:
+    build: *backend-build
+    command: ["python", "-m", "app.workers.telegram_worker"]
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  postgres:
+    image: ${IMAGE_REGISTRY:-docker.io/library}/postgres:16-alpine
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-backup_observer}
+      POSTGRES_USER: ${POSTGRES_USER:-backup_observer}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres_data:

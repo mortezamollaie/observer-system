@@ -1,0 +1,49 @@
+.project-pool-repositories-page { min-width: 0; color: #292926; }
+.project-pool-repositories-page > .page-heading { align-items: center; }
+.project-pool-repositories-heading-actions { min-width: 0; display: flex; justify-content: flex-end; align-items: center; gap: 8px; }
+.project-pool-repositories-heading-actions > button { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.project-pool-repositories-panel { min-width: 0; overflow: hidden; border: 1px solid #e5e4e0; border-radius: 7px; background: #fff; }
+.project-pool-repositories-search { width: min(280px, 30vw); min-width: 0; height: 33px; padding: 0 9px; display: flex; align-items: center; gap: 7px; border: 1px solid #d9d8d3; border-radius: 5px; color: #777671; }
+.project-pool-repositories-search:focus-within { border-color: #55544f; box-shadow: 0 0 0 2px #19191810; }
+.project-pool-repositories-search input { width: 100%; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; color: #34332f; background: transparent; font: inherit; font-size: 11px; }
+.project-pool-repositories-search input::placeholder { color: #777671; }
+.project-pool-repositories-search > button { width: 24px; height: 24px; flex: 0 0 auto; display: grid; place-items: center; border: 0; border-radius: 4px; color: #777671; background: transparent; }
+.project-pool-repositories-search > button:hover { color: #292926; background: #f3f2ef; }
+.project-pool-repositories-table-wrap { width: 100%; overflow-x: auto; }
+.project-pool-repositories-table { width: 100%; min-width: 500px; border-collapse: collapse; text-align: center; font-size: 12px; }
+.project-pool-repositories-table th, .project-pool-repositories-table td { height: 46px; padding: 8px 14px; border-bottom: 1px solid #eeedea; text-align: center; }
+.project-pool-repositories-table th { height: 36px; color: #686762; background: #faf9f7; font-size: 10px; font-weight: 600; }
+.project-pool-repositories-table th:last-child, .project-pool-repositories-table td:last-child { width: 98px; text-align: center; }
+.project-pool-repositories-table td { color: #45443f; }
+.project-pool-repositories-table tr:last-child td { border-bottom: 0; }
+.project-pool-repositories-table td strong { color: #34332f; font-size: 11px; font-weight: 600; }
+.project-pool-repository-link { min-width: 0; display: inline-flex; align-items: center; gap: 7px; color: #45443f; text-decoration-color: #b9b8b1; text-underline-offset: 3px; }
+.project-pool-repository-link > svg { flex: 0 0 auto; color: #777671; }
+.project-pool-repository-link > span { max-width: min(58vw, 720px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-repository-link:hover { color: #1b1b19; text-decoration-color: currentColor; }
+.project-pool-repository-actions { white-space: nowrap; }
+.project-pool-repository-actions .icon-button { width: 29px; height: 29px; margin-left: 4px; }
+.project-pool-repository-actions .is-destructive { color: #8e4b43; }
+.project-pool-repository-actions .is-destructive:hover { color: #a3483d; background: #fbf1ef; }
+.project-pool-repositories-loading { min-height: 128px; }
+.project-pool-repositories-empty { height: 130px !important; color: #686762 !important; text-align: center; }
+.project-pool-repositories-error { padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid #edc9c5; color: #8f3833; background: #fff8f7; font-size: 11px; }
+.project-pool-repositories-pagination { margin: 0; border: 0; border-top: 1px solid #eeedea; border-radius: 0; }
+.project-pool-repository-modal-backdrop { position: fixed; z-index: 120; inset: 0; padding: 18px; display: grid; place-items: center; background: rgb(25 25 24 / 42%); }
+.project-pool-repository-modal { position: relative; width: min(100%, 430px); padding: 23px; border: 1px solid #e2e1dc; border-radius: 8px; background: #fff; box-shadow: 0 18px 60px rgb(20 20 18 / 20%); }
+.project-pool-repository-modal > h2 { padding-right: 32px; color: #292926; font-size: 17px; font-weight: 600; }
+.project-pool-repository-modal-close { position: absolute; top: 12px; right: 12px; }
+.project-pool-repository-modal form { margin-top: 17px; display: grid; gap: 13px; }
+.project-pool-repository-modal form > label { display: grid; gap: 6px; color: #45443f; font-size: 11px; font-weight: 600; }
+.project-pool-repository-modal input { width: 100%; min-width: 0; height: 36px; padding: 0 9px; border: 1px solid #d9d8d3; border-radius: 5px; color: #34332f; background: #fff; font: inherit; font-size: 12px; }
+.project-pool-repository-modal input:focus { border-color: #55544f; outline: none; box-shadow: 0 0 0 2px #19191810; }
+.project-pool-repository-modal input::placeholder { color: #777671; }
+.project-pool-repository-form-actions { margin-top: 3px; display: flex; justify-content: flex-end; gap: 8px; }
+.project-pool-repository-form-actions button { min-height: 34px; }
+@media (max-width: 620px) {
+  .project-pool-repositories-page > .page-heading { align-items: flex-start; }
+  .project-pool-repositories-heading-actions { flex: 1 1 100%; flex-wrap: wrap; }
+  .project-pool-repositories-search { flex: 1 1 220px; width: min(280px, 100%); }
+  .project-pool-repository-link > span { max-width: 56vw; }
+  .project-pool-repository-modal { padding: 19px; }
+}

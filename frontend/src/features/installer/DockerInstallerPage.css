@@ -1,0 +1,79 @@
+.docker-installer-page { width: 100%; min-width: 0; flex: 1; margin: 0 auto; padding: 30px clamp(18px, 3vw, 38px) 28px; }
+.docker-installer-heading { margin-bottom: 21px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.docker-back-button { margin: 0; padding: 0; display: inline-flex; align-items: center; gap: 6px; border: 0; color: #676660; background: transparent; font-size: 11px; font-weight: 600; cursor: pointer; }
+.docker-back-button:hover { color: #252522; }
+.docker-back-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+.docker-installer-kicker { display: block; color: #777671; font-size: 10px; font-weight: 700; letter-spacing: .09em; }
+.docker-installer-heading h1 { margin: 0; color: #252522; font-family: 'Outfit Variable', 'DM Sans Variable', sans-serif; font-size: 29px; font-weight: 500; letter-spacing: -.035em; line-height: 1.2; }
+.docker-workflow-layout { display: grid; grid-template-columns: minmax(270px, .78fr) minmax(0, 1.42fr); align-items: start; gap: 14px; }
+.docker-config-card, .docker-commands-card { min-width: 0; border: 1px solid #e3e2de; border-radius: 8px; background: #fff; }
+.docker-config-card { padding: 17px; }
+.docker-card-heading { margin-bottom: 21px; display: flex; align-items: center; gap: 10px; }
+.docker-card-icon { width: 34px; height: 34px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #dfe7f4; border-radius: 7px; color: #3f5d9d; background: #f2f5fb; }
+.docker-card-heading h2, .docker-commands-heading h2 { color: #292926; font-size: 15px; font-weight: 600; letter-spacing: -.012em; }
+.docker-card-heading p { margin-top: 4px; color: #777671; font-size: 11px; line-height: 1.45; }
+.docker-field { margin-top: 16px; display: grid; gap: 7px; }
+.docker-field > span { color: #474641; font-size: 11px; font-weight: 600; }
+.docker-field .provider-trigger { min-height: 40px; }
+.docker-selected-server { margin-top: 14px; padding: 9px 10px; display: flex; align-items: center; gap: 7px; border: 1px solid #ecebe7; border-radius: 5px; color: #55544f; background: #fafaf8; font-size: 11px; }
+.docker-selected-server svg { flex: 0 0 auto; color: #777671; }
+.docker-selected-server span { overflow: hidden; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.docker-selected-server small { overflow: hidden; margin-left: auto; color: #686762; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.docker-server-loading { min-height: 33px; margin-top: 12px; display: flex; align-items: center; gap: 8px; color: #686762; font-size: 11px; }
+.docker-inline-empty, .docker-access-note { margin-top: 13px; color: #686762; font-size: 11px; line-height: 1.5; }
+.docker-form-error { margin-top: 13px; display: flex; align-items: flex-start; gap: 6px; color: #9b382f; font-size: 11px; line-height: 1.5; }
+.docker-form-error svg { flex: 0 0 auto; margin-top: 1px; }
+.docker-access-note { padding-top: 11px; border-top: 1px solid #eeede9; }
+.docker-plan-note { margin-top: 17px; padding: 10px; border: 1px solid #e8e7e3; border-radius: 5px; color: #55544f; background: #fafaf8; font-size: 11px; line-height: 1.55; }
+.docker-start-button { width: 100%; min-height: 37px; margin-top: 16px; padding: 0 12px; display: inline-flex; justify-content: center; align-items: center; gap: 7px; border: 1px solid #191918; border-radius: 6px; color: #fff; background: #191918; font-size: 12px; font-weight: 600; transition: background-color 140ms ease, border-color 140ms ease; }
+.docker-start-button:hover:not(:disabled) { border-color: #30302e; background: #30302e; }
+.docker-start-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.docker-start-button:disabled { opacity: .55; cursor: not-allowed; }
+.docker-commands-card { padding: 17px 17px 7px; }
+.docker-commands-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.docker-commands-heading h2 { margin-top: 5px; font-size: 18px; font-weight: 500; letter-spacing: -.025em; }
+.docker-run-status { min-height: 23px; padding: 0 8px; display: inline-flex; align-items: center; border: 1px solid #e6e5e1; border-radius: 999px; color: #55544f; background: #f8f7f5; font-size: 10px; font-weight: 600; white-space: nowrap; }
+.docker-run-status-complete, .docker-run-status-already { border-color: #d7e7dc; color: #39754f; background: #f2f8f3; }
+.docker-run-status-running, .docker-run-status-checking { border-color: #dfe7f4; color: #3f5d9d; background: #f2f5fb; }
+.docker-run-status-queued { border-color: #e8ddc4; color: #7b6438; background: #fbf8f1; }
+.docker-run-status-failed { border-color: #e7c5c1; color: #9b382f; background: #fff8f6; }
+.docker-commands-intro { margin-top: 10px; color: #686762; font-size: 11px; line-height: 1.55; }
+.docker-step-list { margin: 18px 0 0; padding: 0; list-style: none; }
+.docker-step { position: relative; padding: 0 0 18px; display: grid; grid-template-columns: 23px minmax(0, 1fr); gap: 10px; }
+.docker-step:not(:last-child)::before { position: absolute; top: 23px; bottom: 0; left: 10px; width: 1px; background: #e9e8e4; content: ''; }
+.docker-step-check { position: relative; z-index: 1; width: 22px; height: 22px; display: grid; place-items: center; border: 1px solid #dcdad5; border-radius: 50%; color: #686762; background: #fff; }
+.docker-step-pending .docker-step-check > span { width: 6px; height: 6px; border-radius: 50%; background: #a09f99; }
+.docker-step-success .docker-step-check { border-color: #b8d8c2; color: #34754d; background: #eff8f1; }
+.docker-step-running .docker-step-check { border-color: #cbd8f0; color: #3f5d9d; background: #f1f5fc; }
+.docker-step-failed .docker-step-check { border-color: #e7c5c1; color: #a53e34; background: #fff5f3; }
+.docker-step-spinner { animation: docker-spin .85s linear infinite; }
+@keyframes docker-spin { to { transform: rotate(360deg); } }
+.docker-step-content { min-width: 0; }
+.docker-step-title-row { min-height: 22px; display: flex; align-items: center; gap: 7px; }
+.docker-step-number { color: #686762; font-family: 'IBM Plex Mono', 'Cascadia Code', monospace; font-size: 10px; font-variant-numeric: tabular-nums; }
+.docker-step-title-row h3 { color: #44433e; font-size: 11px; font-weight: 600; line-height: 1.4; }
+.docker-step-success .docker-step-title-row h3 { color: #39754f; }
+.docker-step-command { margin-top: 7px; padding: 9px 10px; overflow-x: auto; border: 1px solid #eeede9; border-radius: 5px; color: #55544f; background: #f8f7f5; font-family: 'IBM Plex Mono', 'Cascadia Code', monospace; font-size: 10px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+.docker-step-running .docker-step-command { border-color: #dfe7f4; background: #f7f9fd; }
+.docker-step-success .docker-step-command { border-color: #e0ece3; background: #f8fbf8; }
+.docker-step-error { margin-top: 6px; color: #9b382f; font-size: 10px; line-height: 1.5; }
+.docker-step-output { margin-top: 7px; color: #55544f; font-size: 10px; }
+.docker-step-output summary { width: fit-content; cursor: pointer; }
+.docker-step-output summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.docker-step-output pre { max-height: 140px; margin-top: 5px; padding: 8px; overflow: auto; border-radius: 4px; color: #55544f; background: #f8f7f5; font-family: 'IBM Plex Mono', 'Cascadia Code', monospace; font-size: 10px; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+@media (max-width: 960px) {
+  .docker-workflow-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .docker-installer-page { padding-top: 24px; }
+  .docker-installer-heading h1 { font-size: 26px; }
+  .docker-config-card, .docker-commands-card { padding-right: 13px; padding-left: 13px; }
+  .docker-selected-server { flex-wrap: wrap; }
+  .docker-selected-server small { width: 100%; margin-left: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .docker-step-spinner { animation-duration: 1ms; }
+}

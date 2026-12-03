@@ -1,0 +1,96 @@
+.parspack-dns-page { width: 100%; min-width: 0; flex: 1; padding: 32px clamp(18px, 3vw, 38px) 27px; }
+.parspack-dns-heading { margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
+.parspack-dns-heading > div, .parspack-dns-detail-title > div { min-width: 0; }
+.parspack-dns-eyebrow { margin-bottom: 6px; display: block; color: #777671; font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.parspack-dns-heading h1 { color: #252522; font-family: 'Outfit Variable', 'DM Sans Variable', sans-serif; font-size: 29px; font-weight: 500; letter-spacing: -.035em; line-height: 1.2; overflow-wrap: anywhere; }
+.parspack-dns-heading p { margin-top: 6px; color: #777671; font-size: 11px; line-height: 1.5; }
+.parspack-dns-heading-actions { display: flex; flex: 0 0 auto; align-items: center; gap: 7px; }
+.parspack-dns-heading-actions > a { text-decoration: none; }
+.parspack-dns-card { min-width: 0; border: 1px solid #e4e3df; border-radius: 8px; background: #fff; }
+.parspack-dns-card-heading { min-height: 64px; padding: 12px 14px; display: flex; align-items: center; gap: 9px; border-bottom: 1px solid #eeede9; }
+.parspack-dns-card-heading > div { min-width: 0; }
+.parspack-dns-card-icon { width: 30px; height: 30px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e6e5e1; border-radius: 7px; color: #5e5d57; background: #fafaf8; }
+.parspack-dns-card h2 { color: #292926; font-size: 12px; font-weight: 600; }
+.parspack-dns-card p { margin-top: 4px; color: #777671; font-size: 10px; line-height: 1.5; }
+.parspack-dns-search { width: min(240px, 34%); min-width: 150px; height: 32px; margin-left: auto; padding: 0 8px; display: flex; align-items: center; gap: 7px; border: 1px solid #e4e3df; border-radius: 5px; color: #8a8983; background: #fff; }
+.parspack-dns-search:focus-within { border-color: #aaa8a1; }
+.parspack-dns-search input { width: 100%; min-width: 0; border: 0; outline: 0; color: #383834; background: transparent; font-size: 10px; }
+.parspack-dns-search input::placeholder { color: #96958e; }
+.parspack-dns-alert { margin: 0 0 13px; padding: 10px 12px; display: flex; align-items: flex-start; gap: 9px; border: 1px solid #eeddb9; border-radius: 6px; color: #765b24; background: #fffaf0; }
+.parspack-dns-alert > svg { flex: 0 0 auto; margin-top: 1px; }
+.parspack-dns-alert > div { min-width: 0; display: grid; gap: 4px; }
+.parspack-dns-alert strong { font-size: 11px; font-weight: 600; }
+.parspack-dns-alert span { overflow-wrap: anywhere; color: #806a3b; font-size: 10px; line-height: 1.5; }
+.parspack-dns-loading { min-height: 145px; display: grid; place-items: center; }
+.parspack-dns-empty { min-height: 175px; padding: 24px 15px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 9px; color: #898882; text-align: center; }
+.parspack-dns-empty > svg { color: #777671; }
+.parspack-dns-empty > strong { color: #373632; font-size: 12px; font-weight: 600; }
+.parspack-dns-empty > span { max-width: 400px; color: #777671; font-size: 10px; line-height: 1.5; }
+.parspack-dns-table-wrap { width: 100%; overflow-x: auto; border-radius: 0 0 8px 8px; }
+.parspack-dns-table { width: 100%; min-width: 610px; border-collapse: collapse; text-align: left; }
+.parspack-dns-table th { height: 35px; padding: 0 13px; border-bottom: 1px solid #e8e7e3; color: #777671; background: #fafaf8; font-size: 10px; font-weight: 600; white-space: nowrap; }
+.parspack-dns-table td { height: 48px; padding: 8px 13px; border-bottom: 1px solid #efeeeb; color: #55544f; font-size: 10px; vertical-align: middle; }
+.parspack-dns-table tbody tr:last-child td { border-bottom: 0; }
+.parspack-dns-table tbody tr:hover { background: #fdfdfc; }
+.parspack-dns-domain-link { max-width: 330px; padding: 0; overflow: hidden; border: 0; color: #353430; background: transparent; font-size: 11px; font-weight: 600; text-align: left; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }
+.parspack-dns-domain-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.parspack-dns-account-tag { display: inline-block; max-width: 180px; padding: 4px 7px; overflow: hidden; border: 1px solid #e9e8e4; border-radius: 4px; color: #64635d; background: #fafaf8; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.parspack-dns-status { display: inline-flex; align-items: center; gap: 6px; color: #55745e; font-size: 10px; white-space: nowrap; }
+.parspack-dns-status > i { width: 6px; height: 6px; border-radius: 50%; background: #6e9a78; }
+.parspack-dns-open-button, .parspack-dns-icon-button { width: 28px; height: 28px; display: inline-grid; place-items: center; border: 1px solid #e6e5e1; border-radius: 5px; color: #6c6b65; background: #fff; }
+.parspack-dns-open-button:hover, .parspack-dns-icon-button:hover:not(:disabled) { border-color: #cac8c2; color: #252522; background: #f8f7f5; }
+.parspack-dns-back-button { margin: 0 0 17px; padding: 0; display: inline-flex; align-items: center; gap: 6px; border: 0; color: #777671; background: transparent; font-size: 10px; font-weight: 600; cursor: pointer; }
+.parspack-dns-back-button:hover { color: #252522; }
+.parspack-dns-detail-heading { align-items: center; }
+.parspack-dns-detail-title { min-width: 0; display: flex; align-items: center; gap: 11px; }
+.parspack-dns-domain-avatar { width: 38px; height: 38px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e6e5e1; border-radius: 9px; color: #5e5d57; background: #fafaf8; }
+.parspack-dns-detail-title .parspack-dns-eyebrow { margin-bottom: 4px; }
+.parspack-dns-detail-title h1 { font-size: 25px; }
+.parspack-dns-detail-title p { margin-top: 4px; }
+.parspack-dns-record-table { min-width: 760px; }
+.parspack-dns-record-table td { max-width: 420px; }
+.parspack-dns-record-table td > strong { color: #45443f; font-weight: 600; }
+.parspack-dns-type-tag { min-width: 42px; padding: 4px 6px; display: inline-block; border: 1px solid #e8e7e3; border-radius: 4px; color: #55544f; background: #fafaf8; font-size: 9px; font-weight: 700; text-align: center; }
+.parspack-dns-record-value { max-width: 400px; overflow: hidden; display: inline-block; color: #55544f; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; text-overflow: ellipsis; vertical-align: middle; white-space: nowrap; }
+.parspack-dns-access-grid { display: grid; grid-template-columns: minmax(280px, .85fr) minmax(0, 1.15fr); align-items: start; gap: 12px; }
+.parspack-dns-form { padding: 15px; display: grid; gap: 12px; }
+.parspack-dns-form > label { display: grid; gap: 6px; color: #474641; font-size: 10px; font-weight: 600; }
+.parspack-dns-form input { width: 100%; height: 36px; min-width: 0; padding: 0 9px; border: 1px solid #d9d8d3; border-radius: 5px; color: #252522; background: #fff; font-size: 11px; }
+.parspack-dns-form input:focus { border-color: #99978f; outline: 2px solid rgb(80 79 73 / 10%); }
+.parspack-dns-form input::placeholder { color: #96958e; }
+.parspack-dns-security-note { display: flex; align-items: flex-start; gap: 6px; color: #74736d !important; font-size: 9px !important; }
+.parspack-dns-security-note > svg { flex: 0 0 auto; color: #62816a; }
+.parspack-dns-form > .server-primary-button { justify-self: start; }
+.parspack-dns-token-help { margin: 0 15px 15px; padding: 11px 12px; border: 1px solid #eeede9; border-radius: 6px; background: #fafaf8; }
+.parspack-dns-token-help > strong { color: #45443f; font-size: 10px; font-weight: 600; }
+.parspack-dns-token-help p { margin-top: 5px; color: #777671; font-size: 9px; line-height: 1.6; }
+.parspack-dns-token-help a { margin-top: 8px; display: inline-flex; align-items: center; gap: 5px; color: #4d4c47; font-size: 9px; font-weight: 600; text-decoration: none; }
+.parspack-dns-token-help a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.parspack-dns-account-list { padding: 0 13px; }
+.parspack-dns-account-row { min-width: 0; min-height: 63px; display: flex; justify-content: space-between; align-items: center; gap: 10px; border-bottom: 1px solid #efeeeb; }
+.parspack-dns-account-row:last-child { border-bottom: 0; }
+.parspack-dns-account-identity { min-width: 0; display: flex; align-items: center; gap: 9px; }
+.parspack-dns-status-dot { width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: #aaa9a3; }
+.parspack-dns-status-dot.is-active { background: #6e9a78; }
+.parspack-dns-account-identity > div { min-width: 0; display: grid; gap: 4px; }
+.parspack-dns-account-identity strong { max-width: 220px; overflow: hidden; color: #353430; font-size: 10px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.parspack-dns-account-identity span { color: #898882; font-size: 9px; }
+.parspack-dns-account-actions { flex: 0 0 auto; display: flex; align-items: center; gap: 5px; }
+.parspack-dns-account-actions > .server-secondary-button { min-height: 29px; padding: 0 8px; font-size: 10px; }
+.parspack-dns-toggle { min-height: 29px; padding: 0 8px; display: inline-flex; align-items: center; gap: 5px; border: 1px solid #e6e5e1; border-radius: 5px; color: #777671; background: #fff; font-size: 9px; font-weight: 600; cursor: pointer; }
+.parspack-dns-toggle.is-active { border-color: #d8e6db; color: #4e7659; background: #f5faf6; }
+.parspack-dns-toggle:disabled, .parspack-dns-icon-button:disabled { opacity: .55; cursor: not-allowed; }
+.parspack-dns-icon-button { width: 29px; height: 29px; color: #8b5d57; }
+.parspack-dns-spin { animation: parspack-dns-spin 1s linear infinite; }
+@keyframes parspack-dns-spin { to { transform: rotate(360deg); } }
+@media (max-width: 900px) { .parspack-dns-access-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 620px) {
+  .parspack-dns-page { padding: 24px 13px 20px; }
+  .parspack-dns-heading, .parspack-dns-detail-heading { align-items: flex-start; flex-direction: column; }
+  .parspack-dns-heading h1 { font-size: 25px; }
+  .parspack-dns-heading-actions { flex-wrap: wrap; }
+  .parspack-dns-search { width: 100%; min-width: 0; margin: 9px 0 0; }
+  .parspack-dns-card-heading { flex-wrap: wrap; }
+  .parspack-dns-account-row { padding: 10px 0; align-items: flex-start; flex-direction: column; }
+  .parspack-dns-account-actions { align-self: flex-end; }
+}

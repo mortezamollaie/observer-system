@@ -1,0 +1,46 @@
+.command-folders { margin-bottom: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); overflow: hidden; }
+.command-folders-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.command-folder-breadcrumbs { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.command-folder-breadcrumbs > span { display: inline-flex; align-items: center; gap: 6px; min-width: 0; color: var(--muted); }
+.command-folder-breadcrumbs button { display: inline-flex; align-items: center; gap: 7px; padding: 5px 6px; border: 0; border-radius: 4px; background: transparent; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; text-align: left; }
+.command-folder-breadcrumbs button:hover { color: var(--accent); background: var(--canvas); }
+.command-folder-breadcrumbs button[aria-current] { color: var(--ink); font-weight: 600; }
+.command-folder-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; padding: 18px; }
+.command-folder-tile { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 7px; padding: 16px; border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--ink); text-align: left; transition: background 140ms ease, border-color 140ms ease; }
+.command-folder-tile:hover:not(:disabled) { background: var(--canvas); border-color: var(--line); }
+.command-folder-tile:active:not(:disabled) { background: #eef2ff; }
+.command-folder-symbol { color: #e4b458; stroke: #926b25; margin-bottom: 5px; }
+.command-folder-tile strong { width: 100%; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.command-folder-tile small { color: var(--muted); font-size: 12px; line-height: 1.5; }
+.command-folder-create { color: var(--muted); border: 1px dashed var(--line); }
+.command-folder-create > svg { margin-bottom: 5px; }
+.command-folder-tile:disabled { opacity: .6; }
+.command-folder-entry { position: relative; min-width: 0; }
+.command-folder-entry > .command-folder-tile { width: 100%; height: 100%; padding-bottom: 48px; }
+.command-folder-actions { display: flex; align-items: center; gap: 4px; }
+.command-folder-entry > .command-folder-actions { position: absolute; bottom: 8px; inset-inline-end: 10px; }
+.command-folder-actions .icon-button { min-width: 32px; min-height: 32px; }
+.command-folder-actions .command-folder-delete:hover { color: #a52e26; background: #fff1ef; }
+.command-folders-toolbar-actions { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.command-folder-dialog .command-folder-confirm-delete { color: #fff; background: #a52e26; }
+.command-folder-dialog .command-folder-confirm-delete:hover:not(:disabled) { background: #86251f; }
+.command-folder-notice { padding: 20px; color: var(--muted); font-size: 13px; }
+.command-center dialog.command-folder-dialog { position: fixed; margin: auto; width: min(440px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); overflow: auto; border: 0; color: var(--ink); background: var(--surface); padding: 28px; }
+.command-folder-dialog::backdrop { background: rgb(0 0 0 / 40%); }
+.command-folder-dialog h2 { padding-right: 22px; overflow-wrap: anywhere; }
+.command-folder-dialog form { margin-top: 20px; }
+.command-folder-dialog label { display: grid; gap: 8px; font-size: 13px; font-weight: 600; }
+.command-folder-destination { display: grid; gap: 8px; font-size: 13px; font-weight: 600; }
+.command-folder-destination .provider-trigger { min-height: 44px; padding: 10px 18px; }
+.command-folder-destination .provider-trigger > svg { margin: 0; }
+.command-folder-destination :is(.provider-trigger, .provider-options) strong { font-size: 13px; }
+.command-folder-dialog:has(.command-folder-destination [aria-expanded="true"]) { overflow: visible; }
+.command-folder-dialog :is(input, select) { width: 100%; min-height: 42px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); font: inherit; }
+.command-folder-dialog .command-folder-error { color: #a52e26; margin-top: 12px; }
+[dir="rtl"] .command-folder-breadcrumbs > span > svg { transform: scaleX(-1); }
+[dir="rtl"] :is(.command-folder-tile, .command-folder-breadcrumbs button) { text-align: right; }
+@media (max-width: 520px) {
+  .command-folder-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 12px; gap: 8px; }
+  .command-folder-tile { padding: 12px; }
+  .command-folders-toolbar { padding: 10px 12px; }
+}

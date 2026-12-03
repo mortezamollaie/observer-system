@@ -1,0 +1,147 @@
+.arvan-dns-page { width: 100%; min-width: 0; flex: 1; padding: 32px clamp(18px, 3vw, 38px) 27px; }
+.arvan-dns-page-heading { margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.arvan-dns-page-heading h1 { color: #252522; font-family: 'Outfit Variable', 'DM Sans Variable', sans-serif; font-size: 29px; font-weight: 500; letter-spacing: -.035em; line-height: 1.2; }
+.arvan-dns-page-heading > .server-secondary-button { flex: 0 0 auto; }
+.arvan-dns-layout { display: grid; grid-template-columns: minmax(270px, .72fr) minmax(0, 1.28fr); align-items: start; gap: 12px; }
+.arvan-dns-panel { min-width: 0; overflow: hidden; border: 1px solid #e4e3df; border-radius: 8px; background: #fff; }
+.arvan-dns-panel-heading { min-width: 0; padding: 14px; display: flex; align-items: center; gap: 9px; border-bottom: 1px solid #eeede9; }
+.arvan-dns-panel-icon { width: 30px; height: 30px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e6e5e1; border-radius: 7px; color: #5e5d57; background: #fafaf8; }
+.arvan-dns-panel-heading h2 { color: #292926; font-size: 13px; font-weight: 600; }
+.arvan-dns-panel-heading p { margin-top: 4px; color: #777671; font-size: 10px; line-height: 1.45; }
+.arvan-dns-list-heading { min-height: 58px; justify-content: space-between; }
+.arvan-dns-list-heading > div:nth-child(2) { min-width: 0; margin-right: auto; }
+.arvan-dns-form { padding: 14px; display: grid; gap: 12px; }
+.arvan-dns-form > label, .arvan-dns-record-fields > label { min-width: 0; display: grid; gap: 6px; color: #474641; font-size: 11px; font-weight: 600; }
+.arvan-dns-form input, .arvan-dns-record-fields input, .arvan-dns-record-fields select, .arvan-dns-search input { width: 100%; min-width: 0; height: 36px; padding: 0 9px; border: 1px solid #d9d8d3; border-radius: 5px; color: #34332f; background: #fff; font-size: 12px; font-weight: 400; }
+.arvan-dns-form input:focus, .arvan-dns-record-fields input:focus, .arvan-dns-record-fields select:focus, .arvan-dns-record-fields textarea:focus, .arvan-dns-search input:focus, .arvan-dns-modal-select .provider-trigger:focus-visible { border-color: #55544f; outline: none; box-shadow: 0 0 0 2px #19191810; }
+.arvan-dns-security-note { display: flex; align-items: flex-start; gap: 6px; color: #686762; font-size: 10px; line-height: 1.5; }
+.arvan-dns-security-note svg { flex: 0 0 auto; color: #4b7657; }
+.arvan-dns-account-list { padding: 0 14px; }
+.arvan-dns-account-row { min-width: 0; min-height: 70px; padding: 12px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid #efeeeb; }
+.arvan-dns-account-row:last-child { border-bottom: 0; }
+.arvan-dns-account-identity { min-width: 0; display: flex; align-items: center; gap: 9px; }
+.arvan-dns-status-dot { width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: #aaa9a2; }
+.arvan-dns-status-dot.is-active { background: #429563; }
+.arvan-dns-account-identity > div { min-width: 0; display: grid; gap: 4px; }
+.arvan-dns-account-identity strong { overflow: hidden; color: #34332f; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.arvan-dns-account-identity > div > span { color: #777671; font-size: 10px; }
+.arvan-dns-account-actions { flex: 0 0 auto; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px; }
+.arvan-dns-account-actions .server-secondary-button { min-height: 29px; padding: 0 8px; font-size: 10px; }
+.arvan-dns-toggle { min-height: 29px; padding: 0 8px; display: inline-flex; align-items: center; gap: 5px; border: 1px solid #e5e4e0; border-radius: 5px; color: #777671; background: #fff; font-size: 10px; }
+.arvan-dns-toggle:hover:not(:disabled), .arvan-dns-icon-button:hover:not(:disabled) { color: #292926; background: #f7f7f4; }
+.arvan-dns-toggle.is-active { border-color: #d7e7dc; color: #386f50; background: #f4faf5; }
+.arvan-dns-icon-button { width: 29px; height: 29px; flex: 0 0 auto; display: inline-grid; place-items: center; border: 1px solid #e5e4e0; border-radius: 5px; color: #777671; background: #fff; }
+.arvan-dns-icon-button:disabled, .arvan-dns-toggle:disabled { opacity: .55; cursor: not-allowed; }
+.arvan-dns-spin { animation: arvan-dns-rotate .9s linear infinite; }
+@keyframes arvan-dns-rotate { to { transform: rotate(360deg); } }
+.arvan-dns-empty { min-height: 170px; padding: 24px 16px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; color: #777671; text-align: center; }
+.arvan-dns-empty > svg { color: #888780; }
+.arvan-dns-empty > strong { color: #353430; font-size: 12px; font-weight: 600; }
+.arvan-dns-empty > span { max-width: 370px; color: #777671; font-size: 10px; line-height: 1.5; }
+.arvan-dns-empty > button { margin-top: 5px; }
+.arvan-dns-empty .server-primary-button { display: inline-flex; }
+.arvan-dns-loading { min-height: 145px; display: grid; place-items: center; }
+.arvan-dns-loading > .loading-state { min-height: 120px; display: grid; place-items: center; }
+.arvan-dns-alert { margin-bottom: 12px; padding: 11px 13px; display: flex; align-items: flex-start; gap: 9px; border: 1px solid #eadbb5; border-radius: 6px; color: #795b20; background: #fffaf0; }
+.arvan-dns-alert > svg { flex: 0 0 auto; margin-top: 1px; }
+.arvan-dns-alert > div { min-width: 0; display: grid; gap: 4px; }
+.arvan-dns-alert strong { font-size: 11px; font-weight: 600; }
+.arvan-dns-alert span { color: #755e31; font-size: 10px; line-height: 1.5; overflow-wrap: anywhere; }
+.arvan-dns-domains-panel, .arvan-dns-records-panel { margin-bottom: 12px; }
+.arvan-dns-panel .server-table-scroll { border: 0; border-radius: 0; }
+.arvan-dns-search { width: min(230px, 36%); display: grid; gap: 4px; color: #686762; font-size: 9px; font-weight: 600; }
+.arvan-dns-search input { height: 31px; font-size: 11px; }
+.arvan-dns-table-wrap { width: 100%; overflow-x: auto; }
+.arvan-dns-table { text-align: center; }
+.arvan-dns-table th, .arvan-dns-table td { text-align: center; }
+.arvan-dns-domain-link { max-width: 100%; padding: 0; overflow: hidden; border: 0; color: #292926; background: transparent; font-size: 12px; font-weight: 600; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.arvan-dns-domain-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.arvan-dns-account-tag { max-width: 190px; padding: 4px 7px; overflow: hidden; display: inline-block; border: 1px solid #e8e7e3; border-radius: 4px; color: #66655f; background: #fafaf8; font-size: 10px; text-overflow: ellipsis; vertical-align: middle; white-space: nowrap; }
+.arvan-dns-domain-status { display: inline-flex; align-items: center; gap: 6px; color: #577060; font-size: 10px; white-space: nowrap; }
+.arvan-dns-domain-status i { width: 6px; height: 6px; border-radius: 50%; background: #4b9a68; }
+.arvan-dns-open-button { width: 27px; height: 27px; margin: 0 auto; display: grid; place-items: center; border: 1px solid transparent; border-radius: 5px; color: #777671; background: transparent; }
+.arvan-dns-open-button:hover { border-color: #e4e3df; color: #292926; background: #fff; }
+.arvan-dns-heading-actions { margin-left: auto; display: flex; flex: 0 0 auto; align-items: center; gap: 7px; }
+.arvan-dns-heading-actions .server-primary-button, .arvan-dns-heading-actions .server-secondary-button { min-height: 31px; padding: 0 9px; font-size: 10px; }
+.arvan-dns-record-table td strong { display: block; color: #34332f; font-size: 11px; font-weight: 600; }
+.arvan-dns-record-value { max-width: 340px; margin: 0 auto; overflow: hidden; display: block; color: #55544f; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 10px; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.arvan-dns-type-tag { padding: 4px 6px; border: 1px solid #e8e7e3; border-radius: 4px; color: #55544f; background: #fafaf8; font-size: 9px; font-weight: 700; }
+.arvan-dns-cloud-state { color: #777671; font-size: 10px; white-space: nowrap; }
+.arvan-dns-cloud-state.is-cloud { color: #386f50; }
+.arvan-dns-protected { margin-top: 4px; display: flex; justify-content: center; align-items: center; gap: 4px; color: #777671; font-size: 9px; }
+.arvan-dns-record-actions { display: flex; justify-content: center; align-items: center; gap: 5px; }
+.arvan-dns-record-actions .server-secondary-button { min-height: 28px; padding: 0 8px; font-size: 10px; }
+.arvan-dns-record-form { padding: 15px; border-top: 1px solid #eeede9; background: #fcfcfa; }
+.arvan-dns-record-form-heading { margin-bottom: 13px; display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.arvan-dns-record-form-heading h3 { color: #34332f; font-size: 12px; font-weight: 600; }
+.arvan-dns-record-form-heading p { margin-top: 4px; color: #777671; font-size: 10px; line-height: 1.45; }
+.arvan-dns-record-fields { display: grid; grid-template-columns: minmax(140px, .7fr) minmax(160px, 1fr) minmax(90px, .45fr) minmax(170px, .9fr); align-items: end; gap: 10px; }
+.arvan-dns-record-fields input, .arvan-dns-record-fields select { height: 34px; }
+.arvan-dns-cloud-checkbox { min-height: 34px; display: flex !important; align-items: center; gap: 7px !important; font-weight: 500 !important; }
+.arvan-dns-cloud-checkbox > input { width: 14px; height: 14px; accent-color: #292926; }
+.arvan-dns-record-fields .arvan-dns-value-field { grid-column: 1 / -1; }
+.arvan-dns-value-field textarea { width: 100%; min-width: 0; min-height: 96px; padding: 9px; resize: vertical; border: 1px solid #d9d8d3; border-radius: 5px; color: #34332f; background: #fff; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; line-height: 1.5; }
+.arvan-dns-form-actions { margin-top: 12px; display: flex; justify-content: flex-end; gap: 7px; }
+.arvan-dns-form-actions > button { min-height: 32px; padding: 0 10px; font-size: 10px; }
+.arvan-dns-pagination { margin: 0; border: 0; border-top: 1px solid #eeede9; border-radius: 0; }
+.arvan-dns-back-button { margin: 0 0 15px; padding: 0; display: inline-flex; align-items: center; gap: 6px; border: 0; color: #777671; background: transparent; font-size: 11px; }
+.arvan-dns-back-button:hover { color: #292926; }
+.arvan-dns-detail-heading { align-items: flex-end; }
+.arvan-dns-detail-title { min-width: 0; display: flex; align-items: center; gap: 12px; }
+.arvan-dns-domain-avatar { width: 42px; height: 42px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e3e2de; border-radius: 9px; color: #292926; background: #fafaf8; }
+.arvan-dns-detail-heading h1 { overflow-wrap: anywhere; }
+.arvan-dns-domain-meta { min-height: 44px; margin: 0 0 14px; padding: 8px 12px; display: flex; align-items: center; gap: 9px; border: 1px solid #e4e3df; border-radius: 7px; color: #777671; background: #fff; font-size: 10px; }
+.arvan-dns-domain-meta strong { color: #34332f; font-size: 10px; font-weight: 600; }
+.arvan-dns-domain-meta i { width: 1px; height: 17px; margin: 0 3px; background: #e4e3df; }
+.arvan-dns-record-list-heading .arvan-dns-heading-actions { margin-left: auto; }
+.arvan-dns-record-toolbar { min-height: 51px; padding: 9px 12px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #eeede9; background: #fff; }
+.arvan-dns-record-search { width: min(270px, 48%); height: 32px; padding: 0 8px; display: flex; align-items: center; gap: 7px; border: 1px solid #d9d8d3; border-radius: 5px; color: #888780; }
+.arvan-dns-record-search:focus-within { border-color: #55544f; box-shadow: 0 0 0 2px #19191810; }
+.arvan-dns-record-search input { width: 100%; min-width: 0; height: 28px; padding: 0; border: 0; outline: 0; color: #34332f; background: transparent; font-size: 11px; }
+.arvan-dns-record-search input:focus { box-shadow: none; }
+.arvan-dns-record-type-filter { display: flex; align-items: center; gap: 6px; color: #777671; font-size: 10px; white-space: nowrap; }
+.arvan-dns-records-panel { overflow: visible; }
+.arvan-dns-record-type-filter .arvan-dns-filter-select { width: 112px; flex: 0 0 112px; }
+.arvan-dns-filter-select .provider-trigger { height: 32px; min-height: 32px; padding: 0 8px; font-size: 11px; }
+.arvan-dns-filter-select .provider-trigger strong { font-size: 11px; font-weight: 400; }
+.arvan-dns-filter-select .provider-trigger > svg { width: 13px; height: 13px; margin: 0; }
+.arvan-dns-filter-select .provider-options { z-index: 40; }
+.arvan-dns-record-total { margin-left: auto; color: #777671; font-size: 10px; white-space: nowrap; }
+.arvan-dns-record-fqdn { margin-top: 3px; display: block; color: #888780; font-size: 9px; }
+.arvan-dns-record-modal { max-height: min(780px, calc(100dvh - 40px)); }
+.arvan-dns-modal-form { align-items: start; }
+.arvan-dns-modal-form .arvan-dns-select { width: 100%; min-width: 0; }
+.arvan-dns-modal-select .provider-trigger { width: 100%; height: 35px; min-height: 35px; padding: 0 9px; border-color: #d9d8d3; color: #252522; font-size: 12px; font-weight: 400; }
+.arvan-dns-modal-select .provider-trigger strong { color: inherit; font-size: 12px; font-weight: 400; }
+.arvan-dns-modal-select .provider-trigger > svg { width: 14px; height: 14px; margin: 0; }
+.arvan-dns-modal-select .provider-trigger:hover:not(:disabled) { border-color: #b5b3ad; background: #fdfdfc; }
+.arvan-dns-modal-select .provider-trigger:focus-visible { border-color: #55544f; outline: none; box-shadow: 0 0 0 2px #19191810; }
+.arvan-dns-modal-select .provider-options { z-index: 90; max-height: 240px; }
+.arvan-dns-modal-select .provider-options > [role="option"] { min-height: 32px; padding: 6px 8px; font-size: 11px; }
+.arvan-dns-modal-select .provider-options strong { font-size: 11px; font-weight: 500; }
+.server-edit-form.arvan-dns-modal-form > label:nth-of-type(1), .server-edit-form.arvan-dns-modal-form > label:nth-of-type(2), .server-edit-form.arvan-dns-modal-form > label:nth-of-type(5) { grid-column: auto; }
+.arvan-dns-modal-form > .arvan-dns-ip-field, .arvan-dns-modal-form > .arvan-dns-value-field { grid-column: 1 / -1 !important; }
+.arvan-dns-modal-form .arvan-dns-cloud-checkbox { min-height: 35px; }
+.arvan-dns-modal-form .arvan-dns-value-field textarea { min-height: 96px; }
+.arvan-dns-modal-form .arvan-dns-form-actions { margin: 5px 0 0; }
+@media (max-width: 900px) { .arvan-dns-layout { grid-template-columns: minmax(0, 1fr); } .arvan-dns-record-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) {
+  .arvan-dns-page { padding: 24px 13px 20px; }
+  .arvan-dns-page-heading { align-items: flex-start; }
+  .arvan-dns-page-heading h1 { font-size: 25px; }
+  .arvan-dns-page-heading > .server-secondary-button { min-height: 31px; padding: 0 8px; font-size: 10px; }
+  .arvan-dns-account-row { align-items: flex-start; flex-direction: column; }
+  .arvan-dns-account-actions { width: 100%; justify-content: flex-start; }
+  .arvan-dns-panel-heading { gap: 7px; padding: 11px; }
+  .arvan-dns-list-heading { flex-wrap: wrap; }
+  .arvan-dns-search { width: 100%; margin-top: 4px; }
+  .arvan-dns-heading-actions { width: 100%; margin-left: 0; justify-content: flex-end; }
+  .arvan-dns-record-fields { grid-template-columns: minmax(0, 1fr); }
+  .arvan-dns-record-fields .arvan-dns-value-field { grid-column: auto; }
+  .arvan-dns-detail-heading { align-items: flex-start; }
+  .arvan-dns-detail-heading > .server-secondary-button { min-height: 31px; padding: 0 8px; font-size: 10px; }
+  .arvan-dns-domain-meta { flex-wrap: wrap; gap: 6px; }
+  .arvan-dns-record-toolbar { flex-wrap: wrap; }
+  .arvan-dns-record-search { width: 100%; }
+  .arvan-dns-record-total { margin-left: auto; }
+}

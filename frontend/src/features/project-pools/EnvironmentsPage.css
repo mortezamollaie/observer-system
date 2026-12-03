@@ -1,0 +1,124 @@
+.project-pool-profile-modal {
+  position: relative;
+  width: min(100%, 760px);
+  max-height: min(92vh, 900px);
+  overflow-y: auto;
+  padding: 23px;
+  border: 1px solid #e2e1dc;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 18px 60px rgb(20 20 18 / 20%);
+}
+.project-pool-profile-modal > h2 { padding-right: 34px; color: #292926; font-size: 17px; font-weight: 600; }
+.project-pool-profile-intro { margin: 7px 0 17px; color: #686762; font-size: 12px; line-height: 1.55; }
+.project-pool-profile-modal form { display: grid; gap: 13px; }
+.project-pool-profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.project-pool-profile-grid > label,
+.project-pool-profile-modal form > label { min-width: 0; display: grid; align-content: start; gap: 6px; color: #45443f; font-size: 11px; font-weight: 600; }
+.project-pool-profile-grid .project-pool-profile-wide { grid-column: 1 / -1; }
+.project-pool-profile-grid .project-pool-profile-toggle { display: flex; flex-direction: row; align-items: center; gap: 8px; cursor: pointer; }
+.project-pool-profile-grid .project-pool-profile-toggle input { width: 14px; min-height: 14px; flex: 0 0 auto; accent-color: #34332f; }
+.project-pool-profile-grid input,
+.project-pool-profile-grid textarea,
+.project-pool-profile-modal form > label input { width: 100%; min-width: 0; min-height: 36px; padding: 8px 9px; border: 1px solid #d9d8d3; border-radius: 5px; color: #34332f; background: #fff; font: inherit; font-size: 12px; }
+.project-pool-profile-grid textarea { resize: vertical; line-height: 1.5; }
+.project-pool-profile-grid input:focus,
+.project-pool-profile-grid textarea:focus,
+.project-pool-profile-modal form > label input:focus { border-color: #55544f; outline: none; box-shadow: 0 0 0 2px #19191810; }
+.project-pool-profile-clear-token { display: flex !important; align-items: center; gap: 8px !important; }
+.project-pool-profile-clear-token input { width: 14px !important; min-height: 14px !important; }
+.project-pool-profile-users { min-width: 0; max-height: 190px; margin: 0; padding: 9px 11px; overflow-y: auto; border: 1px solid #e5e4e0; border-radius: 5px; }
+.project-pool-profile-users legend { padding: 0 5px; color: #45443f; font-size: 11px; font-weight: 600; }
+.project-pool-profile-users > label { display: flex; align-items: flex-start; gap: 8px; padding: 7px 0; border-bottom: 1px solid #eeedea; cursor: pointer; }
+.project-pool-profile-users > label:last-of-type { border-bottom: 0; }
+.project-pool-profile-users > label > input { width: 14px; height: 14px; margin: 1px 0 0; flex: 0 0 auto; accent-color: #34332f; }
+.project-pool-profile-users > label span { min-width: 0; display: grid; gap: 2px; }
+.project-pool-profile-users > label strong { color: #34332f; font-size: 11px; font-weight: 600; }
+.project-pool-profile-users > label small,
+.project-pool-profile-users > small,
+.project-pool-profile-users > p { color: #686762; font-size: 10px; line-height: 1.5; }
+.project-pool-profile-note,
+.project-pool-environment-hint { margin: 0; color: #686762; font-size: 11px; line-height: 1.5; }
+.project-pool-environment-hint button { padding: 0; border: 0; color: #34332f; background: none; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; font: inherit; }
+.project-pool-environments-page { min-width: 0; color: #292926; }
+.project-pool-environments-page > .page-heading { align-items: center; gap: 12px; }
+.project-pool-environments-page > .page-heading > div:first-child p { margin: 5px 0 0; color: #686762; font-size: 12px; line-height: 1.5; }
+.project-pool-environments-actions { min-width: 0; display: flex; justify-content: flex-end; align-items: center; gap: 8px; }
+.project-pool-environments-actions > button { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.project-pool-environments-actions > button:disabled { cursor: not-allowed; opacity: .55; }
+.project-pool-environments-search { width: min(320px, 34vw); min-width: 0; height: 33px; padding: 0 9px; display: flex; align-items: center; gap: 7px; border: 1px solid #d9d8d3; border-radius: 5px; color: #777671; }
+.project-pool-environments-search:focus-within { border-color: #55544f; box-shadow: 0 0 0 2px #19191810; }
+.project-pool-environments-search input { width: 100%; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; color: #34332f; background: transparent; font: inherit; font-size: 11px; }
+.project-pool-environments-search input::placeholder { color: #777671; }
+.project-pool-environments-search > button { width: 24px; height: 24px; flex: 0 0 auto; display: grid; place-items: center; border: 0; border-radius: 4px; color: #777671; background: transparent; }
+.project-pool-environments-panel { min-width: 0; overflow: hidden; border: 1px solid #e5e4e0; border-radius: 7px; background: #fff; }
+.project-pool-environments-table-wrap { width: 100%; overflow-x: auto; }
+.project-pool-environments-table { width: 100%; min-width: 920px; border-collapse: collapse; text-align: center; font-size: 12px; }
+.project-pool-environments-table th,
+.project-pool-environments-table td { min-height: 46px; padding: 8px 11px; border-bottom: 1px solid #eeedea; text-align: center; }
+.project-pool-environments-table th { height: 36px; color: #686762; background: #faf9f7; font-size: 10px; font-weight: 600; white-space: nowrap; }
+.project-pool-environments-table tr:last-child td { border-bottom: 0; }
+.project-pool-environments-table td { color: #45443f; }
+.project-pool-environments-table td > strong { color: #34332f; font-size: 11px; font-weight: 600; }
+.project-pool-environments-table td > small { display: block; margin-top: 3px; color: #777671; font-size: 10px; }
+.project-pool-environments-table td > a { display: inline-flex; align-items: center; gap: 5px; color: #34332f; text-decoration-color: #b9b8b1; text-underline-offset: 3px; }
+.project-pool-environments-table td > a:hover { text-decoration-color: currentColor; }
+.environment-status { display: inline-flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; color: #686762; font-size: 11px; }
+.environment-status > i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.environment-status-ready { color: #2c7654; }
+.environment-status-failed,
+.environment-status-cleanup_failed { color: #a3483d; }
+.environment-status-preparing,
+.environment-status-building,
+.environment-status-starting,
+.environment-status-seeding,
+.environment-status-deleting,
+.environment-status-cleanup_queued { color: #8b682b; }
+.environment-error { max-width: 230px; overflow: hidden; color: #a3483d !important; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-environment-operation { white-space: nowrap; }
+.project-pool-environment-operation .icon-button { width: 29px; height: 29px; margin-left: 3px; }
+.project-pool-environment-operation .is-destructive { color: #8e4b43; }
+.project-pool-environment-operation .is-destructive:hover { color: #a3483d; background: #fbf1ef; }
+.project-pool-environments-loading { min-height: 128px; }
+.project-pool-environments-empty { height: 130px !important; color: #686762 !important; text-align: center; }
+.project-pool-environments-pagination { margin: 0; border: 0; border-top: 1px solid #eeedea; border-radius: 0; }
+.project-pool-environment-dialog { width: min(100%, 520px); }
+.project-pool-environment-dialog form { gap: 12px; }
+.project-pool-environment-dialog form > label { display: grid; gap: 6px; color: #45443f; font-size: 11px; font-weight: 600; }
+.project-pool-environment-dialog form > label input { width: 100%; height: 36px; padding: 0 9px; border: 1px solid #d9d8d3; border-radius: 5px; color: #34332f; background: #fff; font: inherit; font-size: 12px; }
+.project-pool-environment-dialog form > label input:focus { border-color: #55544f; outline: none; box-shadow: 0 0 0 2px #19191810; }
+.project-pool-environment-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.project-pool-environment-form-row label { min-width: 0; display: grid; gap: 6px; color: #45443f; font-size: 11px; font-weight: 600; }
+.project-pool-environment-form-row input { width: 100%; height: 36px; padding: 0 9px; border: 1px solid #d9d8d3; border-radius: 5px; color: #34332f; background: #fff; font: inherit; font-size: 12px; }
+.project-pool-environment-form-row input:focus { border-color: #55544f; outline: none; box-shadow: 0 0 0 2px #19191810; }
+.project-pool-environment-dialog .project-pool-project-select .provider-trigger { width: 100%; height: 36px; min-height: 36px; padding: 0 11px; }
+.project-pool-environment-dialog .project-pool-project-select .provider-options { z-index: 130; max-height: 220px; }
+.project-pool-events-dialog { width: min(100%, 620px); }
+.project-pool-environment-events { max-height: min(62vh, 620px); margin: 0; padding: 0 4px 0 0; overflow-y: auto; list-style: none; }
+.project-pool-environment-events li { padding: 12px 0; border-bottom: 1px solid #eeedea; }
+.project-pool-environment-events li:last-child { border-bottom: 0; }
+.project-pool-environment-events time { float: right; color: #777671; font-size: 10px; }
+.project-pool-environment-events p { margin: 7px 0 0; color: #45443f; font-size: 12px; line-height: 1.55; }
+@media (max-width: 720px) {
+  .project-pool-environments-page > .page-heading { align-items: flex-start; }
+  .project-pool-environments-actions { flex: 1 1 100%; flex-wrap: wrap; }
+  .project-pool-environments-search { flex: 1 1 220px; width: min(320px, 100%); }
+}
+@media (max-width: 560px) {
+  .project-pool-profile-modal { padding: 18px; }
+  .project-pool-profile-grid { grid-template-columns: 1fr; }
+  .project-pool-profile-grid .project-pool-profile-wide { grid-column: auto; }
+  .project-pool-environment-form-row { grid-template-columns: 1fr; }
+}
+.project-pool-environment-terminal-dialog { width: min(100%, 920px); }
+.project-pool-terminal-title { display: flex; align-items: center; gap: 11px; margin: 0 32px 16px 0; }
+.project-pool-terminal-title > svg { flex: 0 0 auto; color: var(--accent); }
+.project-pool-terminal-title h2 { margin: 0; }
+.project-pool-terminal-title p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.project-pool-terminal-connection { margin-left: auto; color: var(--muted); font-size: 12px; text-transform: capitalize; }
+.project-pool-terminal-connection.is-connected { color: #27804a; }
+.project-pool-terminal-screen { height: min(60vh, 620px); min-height: 320px; overflow: hidden; padding: 12px 14px; border: 1px solid #303330; border-radius: 7px; background: #171a18; }
+.project-pool-terminal-screen:focus-within { box-shadow: inset 0 0 0 2px var(--accent); }
+.project-pool-terminal-screen .xterm { height: 100%; }
+.project-pool-terminal-screen .xterm-viewport { scrollbar-width: thin; scrollbar-color: #505752 #171a18; }
+.project-pool-terminal-note { margin: 10px 0 0; color: var(--muted); font-size: 12px; }

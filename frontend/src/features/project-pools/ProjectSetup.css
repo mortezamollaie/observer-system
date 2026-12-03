@@ -1,0 +1,259 @@
+/* Project setup shares the panel's typography, controls, and quiet table surfaces. */
+.project-pool-project-create-page {
+  --setup-line: #e5e4e0;
+  --setup-muted: #686762;
+  --setup-ink: #34332f;
+  --setup-success: #42664a;
+  --setup-success-surface: #f3f8f3;
+  --setup-error: #943f35;
+  --setup-ease: cubic-bezier(.16, 1, .3, 1);
+  min-width: 0;
+}
+.project-pool-project-create-page > .page-heading { flex-direction: row; justify-content: space-between; align-items: center; gap: 16px; }
+.project-pool-project-create-page > .page-heading h1 { margin: 0; }
+.project-pool-project-create-page > .page-heading p { margin: 5px 0 0; color: var(--setup-muted); font-size: 12px; line-height: 1.5; }
+.project-pool-project-create-back-button { flex: 0 0 auto; gap: 6px; }
+.project-pool-project-create-page .project-pool-project-steps-shell { width: 100%; margin: 0 0 22px; }
+.project-pool-project-steps { display: block; overflow: hidden; border: 1px solid var(--setup-line); border-radius: 7px; background: #faf9f7; }
+.project-pool-project-steps > ol { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; }
+.project-pool-project-step { min-height: 64px; padding: 12px 18px; gap: 11px; border-right: 1px solid var(--setup-line); transition: background-color 180ms ease, color 180ms ease; }
+.project-pool-project-step:last-child { border-right: 0; }
+.project-pool-project-step > span { width: 28px; height: 28px; color: var(--setup-muted); background: #fff; font-size: 12px; transition: background-color 180ms ease, border-color 180ms ease; }
+.project-pool-project-step > div { min-width: 0; display: grid; gap: 4px; }
+.project-pool-project-step strong { color: inherit; font-size: 12px; font-weight: 600; }
+.project-pool-project-step small { color: var(--setup-muted); font-size: 11px; line-height: 1.4; }
+.project-pool-project-step.is-current { background: #fff; }
+.project-pool-project-step.is-current::after { right: 18px; bottom: 0; left: 18px; background: var(--setup-ink); transform-origin: left; animation: project-setup-step-line 320ms var(--setup-ease); }
+.project-pool-project-step.is-complete > span { color: var(--setup-success); border-color: var(--setup-line); background: var(--setup-success-surface); }
+
+.project-pool-project-create-content { width: 100%; margin: 0; }
+.project-pool-project-create-form { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; padding: 20px; border: 1px solid var(--setup-line); border-radius: 7px; background: #fff; }
+.project-setup-form-heading { grid-column: 1 / -1; padding-bottom: 16px; border-bottom: 1px solid var(--setup-line); }
+.project-setup-form-heading h2 { margin: 0; color: var(--setup-ink); font-size: 14px; font-weight: 600; }
+.project-setup-form-heading p { margin: 5px 0 0; color: var(--setup-muted); font-size: 12px; line-height: 1.5; }
+.project-pool-project-create-form > label { gap: 8px; font-size: 12px; }
+.project-pool-project-create-form > label > small { min-height: 30px; color: var(--setup-muted); font-size: 11px; overflow-wrap: anywhere; }
+.project-pool-project-create-form .provider-trigger { width: 100%; min-height: 40px; font-size: 12px; }
+.project-pool-project-name-control > input { height: 40px; }
+.project-pool-project-name-control > button { width: 40px; height: 40px; min-height: 40px; flex: 0 0 auto; padding: 0; justify-content: center; }
+.project-pool-project-create-actions { grid-column: 1 / -1; padding-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 18px; border-top: 1px solid var(--setup-line); }
+.project-pool-project-create-actions > span { min-width: 0; display: flex; align-items: center; gap: 7px; color: var(--setup-muted); font-size: 11px; line-height: 1.5; }
+.project-pool-project-create-actions > span > svg { flex: 0 0 auto; }
+.project-pool-project-create-actions code { overflow-wrap: anywhere; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+.project-pool-project-create-actions > button { flex: 0 0 auto; gap: 8px; }
+.project-setup-prerequisites, .project-setup-load-error { margin-top: 16px; padding: 14px 16px; display: flex; align-items: center; gap: 12px; border: 1px solid var(--setup-line); border-radius: 7px; background: #faf9f7; color: var(--setup-muted); font-size: 12px; }
+.project-setup-prerequisites > svg, .project-setup-load-error > svg { flex: 0 0 auto; }
+.project-setup-prerequisites > p { flex: 1; margin: 0; line-height: 1.6; }
+.project-setup-prerequisites > button, .project-setup-load-error > button { margin-left: auto; flex: 0 0 auto; gap: 6px; }
+.project-setup-load-error { margin: 0; color: var(--setup-error); }
+.project-setup-load-error p { margin: 4px 0 0; color: var(--setup-muted); }
+
+.project-pool-build-page { background: transparent; }
+.project-pool-build-page .project-pool-build-workspace { width: 100%; margin: 0; padding: 0; border: 0; background: transparent; }
+.project-pool-build-page .project-pool-repository-access { width: 100%; margin: 0 0 18px; padding: 14px 16px; border: 1px solid var(--setup-line); border-radius: 7px; background: #fff; }
+.project-pool-build-page .project-pool-repository-access-failure { margin-top: 12px; justify-content: flex-end; }
+.project-pool-build-page .project-pool-repository-access .project-setup-progress.is-success { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; }
+.project-pool-build-page .project-pool-repository-access .project-setup-progress.is-success > .project-setup-progress-heading { flex: 1 1 220px; }
+.project-pool-build-page .project-pool-repository-access .project-setup-progress.is-success > .project-setup-progress-track { display: none; }
+.project-pool-build-page .project-pool-repository-access .project-setup-progress.is-success > p { margin: 0; }
+.project-pool-build-page .project-pool-build-setup { width: 100%; margin: 0; }
+.project-pool-repository-access-inline { margin: 0 0 16px; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; border: 1px solid var(--setup-line); border-radius: 6px; background: #faf9f7; }
+.project-pool-repository-access-inline > .project-setup-progress { min-width: 0; flex: 1 1 auto; }
+.project-pool-repository-access-inline > .project-setup-progress .project-setup-progress-track { max-width: 300px; }
+.project-pool-repository-access-inline > button { flex: 0 0 auto; }
+.project-pool-files-actions { display: flex; align-items: center; gap: 7px; }
+.project-pool-files-browser { margin-top: 10px; animation: project-operation-panel-enter 180ms var(--setup-ease) both; }
+/* Keep the initial workflow focused on its two setup tasks. */
+.project-setup-build-grid { min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.project-pool-build-page .project-setup-stage { min-width: 0; margin: 0; padding: 20px; border: 1px solid var(--setup-line); border-radius: 8px; background: #fff; }
+.project-pool-build-page .project-pool-env-setup { margin: 0; padding: 20px; border: 1px solid var(--setup-line); border-radius: 8px; background: #fff; }
+.project-setup-stage-heading { margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.project-setup-stage-heading > div { min-width: 0; display: flex; align-items: center; gap: 8px; }
+.project-setup-stage-heading h2 { margin: 0; color: var(--setup-ink); font-size: 14px; font-weight: 600; }
+.project-setup-stage-number { width: 22px; height: 22px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid var(--setup-line); border-radius: 4px; color: var(--setup-muted); background: #faf9f7; font-size: 11px; }
+.project-setup-stage-number.is-success { color: var(--setup-success); background: var(--setup-success-surface); }
+.project-setup-stage-state { color: var(--setup-muted); font-size: 10px; white-space: nowrap; }
+.project-setup-stage-state.is-success { color: var(--setup-success); }
+.project-setup-stage-state.is-failed { color: var(--setup-error); }
+.project-setup-stage-state.is-running { color: var(--setup-ink); }
+.project-setup-pending { min-height: 126px; padding: 20px 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; color: var(--setup-muted); text-align: center; }
+.project-setup-pending > p { max-width: 30ch; margin: 0; font-size: 12px; line-height: 1.7; }
+.project-pool-build-page .project-pool-branch-form input { height: 36px; font-size: 12px; }
+.project-pool-build-page .project-pool-branch-input-row > button { min-width: 62px; min-height: 36px; }
+.project-pool-build-page .project-pool-files-setup { margin-top: 18px; padding-top: 16px; }
+.project-pool-files-heading h3 { margin: 0 0 4px; color: var(--setup-ink); font-size: 12px; font-weight: 600; }
+.project-pool-build-page .project-pool-files-heading { align-items: flex-start; }
+.project-pool-build-page .project-pool-files-heading > div { min-width: 0; }
+.project-pool-build-page .project-pool-files-heading small { font-size: 10px; }
+.project-pool-build-page .project-pool-files-table-wrap { height: 220px; scrollbar-width: thin; scrollbar-color: #cfcec8 transparent; }
+.project-pool-build-page .project-pool-files-table-wrap::-webkit-scrollbar { display: block; width: 6px; height: 6px; }
+.project-pool-build-page .project-pool-files-table-wrap::-webkit-scrollbar-thumb { border-radius: 3px; background: #cfcec8; }
+.project-pool-build-page .project-pool-files-table { min-width: 440px; font-size: 11px; }
+.project-pool-build-page .project-pool-files-table th { font-size: 10px; }
+.project-pool-build-page .project-pool-files-name > button, .project-pool-build-page .project-pool-files-name > span { max-width: 180px; font-size: 11px; }
+.project-pool-build-page .project-pool-files-empty .loading-state { min-height: 80px; }
+.project-pool-build-page .project-pool-env-template-select .provider-trigger { min-height: 36px; font-size: 11px; }
+.project-pool-build-page .project-pool-env-editor textarea { min-height: 240px; font-size: 12px; }
+.project-pool-build-page .project-pool-env-editor > div { flex-wrap: wrap; align-items: flex-start; gap: 10px; }
+.project-pool-build-page .project-pool-env-editor > div > small { flex: 1 1 100%; font-size: 11px; }
+.project-pool-build-page .project-pool-env-editor > div > button { margin-left: auto; }
+.project-pool-build-page .project-pool-command-setup textarea { min-height: 140px; font-size: 12px; }
+.project-pool-build-page .project-pool-command-steps .command-setup-fields textarea { min-height: 72px; padding: 8px 9px; border: 1px solid #d9d8d3; border-radius: 5px; color: #34332f; background: #fff; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; resize: vertical; }
+.project-pool-build-page .project-pool-command-steps .command-setup-fields textarea:focus { border-color: #5275de; outline: none; box-shadow: 0 0 0 3px #2857df16; }
+.project-pool-build-page .project-pool-command-steps .command-setup-fields textarea:disabled { color: #777671; background: #f8f7f5; }
+.project-pool-build-page .project-pool-command-steps .command-setup-step { background: #fff; }
+.project-pool-build-page .project-pool-command-steps .command-setup-heading > div > p { margin: 4px 0 0; color: var(--setup-muted); font-size: 11px; line-height: 1.5; }
+.project-pool-build-page .project-pool-command-actions { flex-wrap: wrap; gap: 8px; }
+.project-pool-build-page .project-pool-command-actions > small:first-child { flex: 1 1 100%; }
+.project-pool-build-page .project-pool-command-action-buttons { margin-left: auto; }
+.project-pool-build-page .project-pool-command-status { margin-top: 18px; }
+.project-pool-build-page .project-pool-command-status > pre { min-height: 140px; max-height: 240px; margin-top: 12px; font-size: 11px; scrollbar-color: #66655f #242421; scrollbar-width: thin; }
+.project-pool-build-page .project-pool-command-last-run { margin: 10px 0 0; }
+.project-pool-build-page .project-pool-port-detection { margin-top: 18px; padding: 16px; border-radius: 7px; background: #fff; }
+.project-pool-build-page .project-pool-port-detection h3 { font-size: 14px; }
+.project-pool-build-page .project-pool-port-detection > header > button { min-height: 33px; font-size: 11px; }
+.project-pool-build-page .project-pool-port-table-wrap { border: 1px solid var(--setup-line); border-radius: 5px; }
+.project-pool-build-page .project-pool-port-table { font-size: 12px; }
+.project-pool-build-page .project-pool-port-table th { height: 36px; background: #faf9f7; font-size: 10px; font-weight: 600; }
+.project-pool-build-page .project-pool-port-table td { height: 42px; font-size: 12px; }
+.project-pool-build-page .project-pool-port-table td > code { font-size: 12px; }
+.project-pool-build-page .project-pool-build-next-step { margin-top: 18px; padding-top: 16px; }
+.project-pool-build-page .project-pool-build-next-step > button { min-height: 33px; }
+
+.project-setup-progress { min-width: 0; }
+.project-setup-progress-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.project-setup-progress-label { min-width: 0; display: inline-flex; align-items: center; gap: 7px; color: var(--setup-ink); }
+.project-setup-progress-label > svg { flex: 0 0 auto; }
+.project-setup-progress-label > strong { font-size: 12px; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
+.project-setup-progress-heading > small { flex: 0 0 auto; color: var(--setup-muted); font-size: 10px; }
+.project-setup-progress-track { position: relative; height: 4px; margin-top: 10px; overflow: hidden; border-radius: 2px; background: #eeedea; }
+.project-setup-progress-track > span { position: absolute; inset: 0 auto 0 0; width: 100%; border-radius: inherit; background: var(--setup-ink); transform: scaleX(0); transform-origin: left; transition: transform 320ms var(--setup-ease), background-color 180ms ease; }
+.project-setup-progress.is-running .project-setup-progress-track > span { width: 30%; animation: project-setup-progress-travel 1600ms cubic-bezier(.45, 0, .25, 1) infinite; }
+.project-setup-progress.is-success .project-setup-progress-track > span { background: var(--setup-success); transform: scaleX(1); }
+.project-setup-progress.is-failed .project-setup-progress-track > span { background: var(--setup-error); transform: scaleX(1); }
+.project-setup-progress.is-success .project-setup-progress-label { color: var(--setup-success); }
+.project-setup-progress.is-failed .project-setup-progress-label { color: var(--setup-error); }
+.project-setup-progress > p { margin: 8px 0 0; color: var(--setup-muted); font-size: 11px; line-height: 1.6; }
+.project-setup-progress.is-failed > p { color: var(--setup-error); }
+.project-setup-check > path { stroke-dasharray: 24; animation: project-setup-confirm 240ms ease-out; }
+.project-pool-pull-status .project-setup-progress { margin-top: 8px; }
+.project-pool-pull-status.is-success .project-setup-progress { display: none; }
+.project-pool-port-detection > .project-setup-progress { margin-top: 16px; }
+.project-pool-env-setup > .project-setup-progress { margin-top: 12px; }
+
+.project-setup-loading { grid-column: 1 / -1; padding: 18px; border: 1px solid var(--setup-line); border-radius: 7px; background: #fff; }
+.project-setup-loading-label { display: flex; align-items: center; gap: 8px; color: var(--setup-muted); font-size: 12px; }
+.project-setup-skeleton-grid { margin-top: 22px; display: grid; grid-template-columns: repeat(var(--setup-skeleton-columns, 3), minmax(0, 1fr)); gap: 24px; }
+.project-setup-skeleton { display: grid; gap: 12px; }
+.project-setup-skeleton > span { height: 36px; display: block; border-radius: 4px; background: #eeedea; animation: project-setup-loading-breathe 1600ms ease-in-out infinite; }
+.project-setup-skeleton > span:first-child { width: 40%; height: 10px; }
+.project-setup-skeleton > span:last-child { width: 72%; height: 10px; }
+.project-pool-domain-step-content { width: 100%; margin: 0 0 24px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.project-pool-domain-step-content > :is(.project-pool-domain-step-summary, .project-pool-domain-step-card, .project-setup-loading) { grid-column: 1 / -1; }
+.project-pool-domain-step-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 16px; }
+.project-pool-domain-step-summary > small { grid-column: auto; align-self: center; }
+.project-pool-domain-step-form { align-self: stretch; }
+.project-pool-domain-step-actions > button { margin-left: auto; }
+.project-setup-domain-list { margin: 14px 0 0; padding: 0; list-style: none; }
+.project-setup-domain-list > li { padding: 12px 0; display: grid; grid-template-columns: 80px minmax(0, 1fr) auto; align-items: center; gap: 12px; border-top: 1px solid var(--setup-line); color: var(--setup-muted); font-size: 12px; }
+.project-setup-domain-list strong { color: var(--setup-ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.project-setup-domain-list small { margin-left: 4px; color: var(--setup-muted); font-size: 10px; font-weight: 400; }
+.project-setup-domain-list code { font-size: 11px; }
+.project-pool-domain-step-result > .project-setup-progress { margin-top: 0; }
+.project-pool-domain-step-select .provider-trigger { font-size: 12px; }
+.project-setup-deployment { margin-top: 18px; padding: 16px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, 240px) auto; align-items: center; gap: 14px 20px; border: 1px solid var(--setup-line); border-radius: 7px; background: #fff; }
+.project-setup-deployment-heading h2 { margin: 0 0 5px; color: var(--setup-ink); font-size: 14px; font-weight: 600; }
+.project-setup-deployment-heading p { max-width: 65ch; margin: 0; color: var(--setup-muted); font-size: 11px; line-height: 1.6; }
+.project-setup-deployment > label { min-width: 0; display: grid; gap: 6px; color: var(--setup-muted); font-size: 11px; }
+.project-setup-deployment .provider-trigger { width: 100%; min-height: 36px; font-size: 11px; }
+.project-setup-deployment .provider-options { max-height: 220px; }
+.project-setup-deployment-actions { display: flex; gap: 8px; align-items: center; }
+.project-setup-deployment-actions > button { gap: 6px; white-space: nowrap; }
+.project-setup-deployment > small { grid-column: 1 / -1; color: var(--setup-muted); font-size: 11px; line-height: 1.6; }
+.project-setup-unsaved, .project-setup-deployment > small.project-setup-unsaved { color: #786437; }
+.project-pool-build-page .project-pool-env-editor > div > button { margin-left: 0; }
+.project-pool-build-page .project-pool-env-editor > div > button:last-child { margin-left: auto; }
+
+.project-pool-operations-nav { width: 100%; margin: 0 0 18px; padding: 4px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; border: 1px solid var(--setup-line); border-radius: 8px; background: #f7f6f4; }
+.project-pool-operations-nav > button { min-width: 0; min-height: 40px; padding: 8px 14px; border: 0; border-radius: 5px; color: var(--setup-muted); background: transparent; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; transition: color 160ms ease, background-color 160ms ease, box-shadow 160ms ease; }
+.project-pool-operations-nav > button:hover { color: var(--setup-ink); background: #fff; }
+.project-pool-operations-nav > button.is-active { color: #20201e; background: #fff; box-shadow: 0 1px 3px #19191816; }
+.project-pool-operations-nav > button:focus-visible { outline: 2px solid #4b6fe0; outline-offset: 2px; }
+.project-pool-operations-nav > button:disabled { color: #9b9a95; cursor: not-allowed; }
+.project-pool-build-page.is-project-operations-page .project-pool-build-setup { margin-top: 0; }
+.project-pool-build-page.is-project-operations-page .project-setup-build-grid { grid-template-columns: minmax(0, 1fr); border: 0; border-radius: 0; background: transparent; }
+.project-pool-build-page.is-project-operations-page .project-pool-operation-panel { min-width: 0; padding: 20px; border: 1px solid var(--setup-line); border-radius: 8px; background: #fff; animation: project-operation-panel-enter 220ms var(--setup-ease) both; }
+.project-pool-build-page.is-project-operations-page .project-pool-env-setup,
+.project-pool-build-page.is-project-operations-page .project-pool-command-setup { margin: 0; border: 1px solid var(--setup-line); }
+.project-pool-operation-panel-heading { margin: 0 0 18px; padding-bottom: 14px; border-bottom: 1px solid var(--setup-line); }
+.project-pool-operation-panel-heading h2 { margin: 0; color: var(--setup-ink); font-size: 15px; font-weight: 600; }
+.project-pool-operation-panel-heading p { margin: 5px 0 0; color: var(--setup-muted); font-size: 12px; line-height: 1.55; }
+.project-pool-build-page.is-project-operations-page .project-setup-deployment { margin-top: 0; padding: 20px; animation: project-operation-panel-enter 220ms var(--setup-ease) both; }
+.project-pool-build-page .project-pool-env-setup:has(.provider-trigger[aria-expanded="true"]),
+.project-pool-build-page .project-pool-command-setup:has(.provider-trigger[aria-expanded="true"]),
+.project-pool-build-page .project-setup-deployment:has(.provider-trigger[aria-expanded="true"]) { position: relative; z-index: 90; }
+.project-pool-operation-run-status { margin-top: 18px; padding: 16px; border: 1px solid var(--setup-line); border-radius: 8px; background: #fff; animation: project-operation-panel-enter 220ms var(--setup-ease) both; }
+.project-pool-build-page .project-pool-operation-run-status > .project-setup-progress { margin-top: 0; }
+.project-pool-build-page .project-pool-operation-run-status > .project-pool-command-last-run { margin: 10px 0 0; display: block; color: var(--setup-muted); font-size: 11px; }
+.project-pool-build-page .project-pool-operation-run-status > pre { min-height: 110px; max-height: 300px; margin: 12px 0 0; padding: 12px; overflow: auto; border-radius: 6px; color: #e9e9e5; background: #242421; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; scrollbar-color: #66655f #242421; scrollbar-width: thin; }
+
+@keyframes project-operation-panel-enter { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+@container workspace (max-width: 1000px) {
+  .project-setup-deployment { grid-template-columns: minmax(0, 1fr) auto; }
+  .project-setup-deployment-heading { grid-column: 1 / -1; }
+}
+@container workspace (max-width: 640px) {
+  .project-setup-deployment { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .project-setup-deployment-actions { justify-content: flex-end; flex-wrap: wrap; }
+  .project-setup-deployment-actions > button { min-height: 44px; }
+}
+
+@keyframes project-setup-progress-travel { from { transform: translateX(-110%); } to { transform: translateX(340%); } }
+@keyframes project-setup-step-line { from { transform: scaleX(.1); } to { transform: scaleX(1); } }
+@keyframes project-setup-confirm { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+@keyframes project-setup-loading-breathe { 50% { opacity: .45; } }
+
+@container workspace (max-width: 1000px) {
+  .project-setup-build-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-pool-build-page .project-pool-command-setup:has(.project-pool-command-status) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 20px; }
+  .project-pool-build-page .project-pool-command-setup > .project-setup-stage-heading { grid-column: 1 / -1; }
+  .project-pool-build-page .project-pool-command-status { margin-top: 0; }
+  .project-pool-project-create-form { column-gap: 16px; }
+}
+@container workspace (max-width: 640px) {
+  .project-pool-project-create-page > .page-heading { flex-wrap: nowrap; align-items: flex-start; }
+  .project-pool-project-create-page > .page-heading > div { flex: 1 1 0; }
+  .project-pool-repository-access-inline { align-items: flex-start; flex-direction: column; }
+  .project-pool-repository-access-inline > button { margin-left: auto; }
+  .project-pool-files-actions { gap: 5px; }
+  .project-pool-operations-nav { gap: 2px; }
+  .project-pool-operations-nav > button { min-height: 42px; padding: 8px 5px; font-size: 11px; }
+  .project-pool-project-create-page > .page-heading h1 { font-size: 23px; }
+  .project-pool-project-step { min-height: 60px; padding: 12px 10px; gap: 7px; }
+  .project-pool-project-step small { display: none; }
+  .project-pool-project-step > span { width: 24px; height: 24px; font-size: 11px; }
+  .project-pool-project-step.is-current::after { right: 10px; left: 10px; }
+  .project-pool-project-create-form, .project-setup-build-grid, .project-pool-domain-step-content { grid-template-columns: minmax(0, 1fr); }
+  .project-pool-project-create-form { padding: 16px; gap: 18px; }
+  .project-pool-project-create-form > label > small { min-height: 0; }
+  .project-pool-project-create-actions { flex-wrap: wrap; }
+  .project-pool-project-create-actions > span { flex: 1 1 100%; }
+  .project-pool-project-create-actions > button { margin-left: auto; }
+  .project-pool-build-page .project-setup-stage,
+  .project-pool-build-page .project-pool-env-setup { padding: 16px; }
+  .project-setup-pending { min-height: 84px; padding: 14px 4px; }
+  .project-pool-build-page .project-pool-command-setup:has(.project-pool-command-status) { display: block; }
+  .project-pool-build-page .project-pool-command-status { margin-top: 18px; }
+  .project-setup-skeleton-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .project-pool-domain-step-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-pool-domain-step-summary > small { grid-column: 1 / -1; }
+  .project-setup-prerequisites, .project-setup-load-error { flex-wrap: wrap; }
+  .project-setup-prerequisites > p { flex-basis: calc(100% - 30px); }
+  .project-pool-build-page .project-pool-env-editor > div > button, .project-pool-build-page .project-pool-build-next-step > button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-pool-project-create-page *, .project-pool-project-create-page *::before, .project-pool-project-create-page *::after { animation: none !important; transition-duration: 0ms !important; }
+  .project-setup-progress.is-running .project-setup-progress-track > span { width: 40%; transform: none; }
+  .project-setup-progress.is-running .loading-spinner { border-top-color: transparent; }
+}

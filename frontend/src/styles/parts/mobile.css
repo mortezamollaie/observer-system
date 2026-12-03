@@ -1,0 +1,61 @@
+/* Phone layout: off-canvas navigation, full-width content and stacked tables. */
+.workspace-menu-button, .sidebar-close-button { display: none; }
+
+@media (max-width: 760px) {
+  html.workspace-navigation-open, html.workspace-navigation-open body { overflow: hidden; }
+
+  .workspace-shell { grid-template-columns: minmax(0, 1fr); }
+  .workspace-sidebar { position: fixed; z-index: 1000; top: 0; bottom: 0; left: 0; width: min(86vw, 300px); height: 100dvh; max-height: none; padding: 0 14px 14px; align-items: stretch; visibility: hidden; transform: translateX(-104%); transition: transform 220ms cubic-bezier(.2, .8, .2, 1), visibility 0s linear 220ms; }
+  .workspace-sidebar.is-open { visibility: visible; transform: none; box-shadow: 0 0 48px #0000004d; transition: transform 220ms cubic-bezier(.2, .8, .2, 1); }
+  .workspace-navigation-backdrop { position: fixed; z-index: 999; inset: 0; background: #1919186b; animation: workspace-backdrop-in 180ms ease; }
+  .sidebar-brand { justify-content: space-between; padding: 0 4px 0 8px; }
+  .sidebar-close-button, .workspace-menu-button { width: 40px; height: 40px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #deddd9; border-radius: 8px; color: #33322f; background: #fff; }
+  .sidebar-close-button { border-color: transparent; background: transparent; }
+  .sidebar-close-button:hover, .workspace-menu-button:hover { color: #191918; background: #f1f0ed; }
+  .sidebar-nav-item, .sidebar-nav-group .sidebar-nav-item { min-height: 44px; font-size: 14px; }
+  .sidebar-nav-group .sidebar-nav-subpages .sidebar-nav-item { min-height: 40px; font-size: 13px; }
+  .sidebar-nav-group-title { font-size: 11.5px; }
+  .sign-out-button { width: 40px; height: 40px; }
+
+  .workspace-topbar { position: sticky; z-index: 50; top: 0; height: 58px; padding: 0 12px; gap: 10px; }
+  .workspace-location { min-width: 0; flex: 1 1 auto; flex-wrap: nowrap; overflow: hidden; white-space: nowrap; }
+  .workspace-location > :not(:last-child) { display: none; }
+  .workspace-location > :last-child { overflow: hidden; text-overflow: ellipsis; font-size: 14px; }
+  .workspace-topbar-right { flex: 0 0 auto; gap: 8px; }
+  .workspace-theme-toggle { width: 40px; height: 40px; }
+  .workspace-status { font-size: 0; gap: 0; }
+  .workspace-canvas { min-height: calc(100dvh - 58px); }
+  .canvas-footer { min-height: 44px; padding: 0 14px; }
+
+  /* Comfortable touch targets for common controls. */
+  .workspace-main :is(.primary-button, .secondary-button, .server-primary-button, .server-secondary-button, .text-button) { min-height: 42px; }
+  .workspace-main :is(input:not([type="checkbox"], [type="radio"], [type="range"]), select, textarea) { font-size: 16px; }
+
+  .command-project-actions { width: 100%; margin-inline-start: 0; justify-content: flex-start; flex-wrap: wrap; }
+
+  /* Dialogs use the full width of the screen. */
+  .workspace-main dialog, .workspace-main [role="dialog"] { max-width: calc(100vw - 20px); }
+}
+
+@keyframes workspace-backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* Tables become labelled cards; useResponsiveTableLabels copies the headings. */
+@media (max-width: 640px) {
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) { width: 100%; min-width: 0 !important; display: block; border: 0; border-collapse: separate; background: transparent; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody { display: grid; gap: 10px; padding: 0; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr { min-width: 0; height: auto; padding: 6px 14px; display: block; border: 1px solid #e3e2de; border-radius: 10px; background: #fff; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td { width: auto !important; min-width: 0 !important; max-width: none !important; min-height: 36px; padding: 7px 0 !important; display: flex; justify-content: space-between; align-items: center; gap: 14px; border: 0; border-bottom: 1px solid #efeeea; text-align: right; white-space: normal; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td:last-child { border-bottom: 0; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td[data-label]:not([data-label=""])::before { flex: 0 0 auto; max-width: 42%; color: #72716d; font-size: 12px; font-weight: 600; letter-spacing: .01em; text-align: left; content: attr(data-label); }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td:is([data-label=""], [colspan]) { justify-content: flex-end; flex-wrap: wrap; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td[colspan] { justify-content: center; text-align: center; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td > * { min-width: 0; max-width: 100%; }
+  /* Cells with several parts (title and description) stack under their label. */
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td:has(> :nth-child(2)):not(:has(> :is(button, a, input, select))) { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: end; row-gap: 3px; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td:has(> :nth-child(2)):not(:has(> :is(button, a, input, select)))::before { max-width: none !important; justify-self: start; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr > td:has(> :is(button, a)) { flex-wrap: wrap; row-gap: 6px; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr:has(> td[colspan]:only-child) { padding: 4px 10px; }
+  .workspace-main table:not(.project-pool-build-folder-table, .project-pool-port-table) > tbody > tr:has(> td[colspan]:only-child) > td { border-bottom: 0; }
+  .workspace-main :where(.table-wrap, [class$="-table-wrap"], [class$="-table-scroll"], [class*="-table-scroll"]):has(> table) { overflow: visible; border: 0; background: transparent; box-shadow: none; }
+}

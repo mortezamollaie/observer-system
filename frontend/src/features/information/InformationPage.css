@@ -1,0 +1,28 @@
+.information-content { display: grid; gap: 14px; }
+.information-database-summary { margin: 18px 0 0 42px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.information-database-size { min-width: 0; }
+.information-database-size > span, .information-database-details dt, .information-runtime-details dt { display: block; color: #777671; font-size: 11px; font-weight: 500; }
+.information-database-size strong { display: block; margin-top: 4px; color: #252522; font-size: calc(clamp(24px, 3vw, 34px) + 1px); font-weight: 550; letter-spacing: -.035em; font-variant-numeric: tabular-nums; line-height: 1.15; }
+.information-database-details, .information-runtime-details { margin: 0; display: flex; align-items: center; gap: 26px; }
+.information-database-details > div, .information-runtime-details > div { min-width: 110px; }
+.information-database-details dd, .information-runtime-details dd { margin: 5px 0 0; color: #353430; font-size: 12px; font-weight: 600; }
+.information-status { display: inline-flex; min-height: 21px; padding: 2px 8px; align-items: center; border: 1px solid #e2e1dc; border-radius: 999px; color: #777671; background: #fafaf8; font-size: 10px; font-weight: 600; }
+.information-status.is-connected, .information-status.is-operational { border-color: #d7e7dc; color: #386f50; background: #f4faf5; }
+.information-status.is-unavailable { border-color: #e7c5c1; color: #8d2922; background: #fff8f6; }
+.information-runtime-details { margin: 18px 0 0 42px; justify-content: flex-start; }
+.information-runtime-details > div { min-width: 160px; }
+.information-runtime-details dd { display: flex; align-items: center; }
+.information-jobs-table-wrap { margin-top: 18px; }
+.information-jobs-table { min-width: 800px; }
+.information-jobs-table th, .information-jobs-table td { text-align: center; }
+.information-jobs-table td:first-child { text-align: left; }
+.information-jobs-table td:first-child strong { white-space: normal; }
+.information-page-loader { min-height: 180px; }
+
+@media (max-width: 760px) {
+  .information-database-summary { margin-left: 0; align-items: flex-start; flex-direction: column; gap: 16px; }
+  .information-database-details, .information-runtime-details { width: 100%; flex-wrap: wrap; gap: 16px 24px; }
+  .information-runtime-details { margin-left: 0; }
+  .information-database-details > div, .information-runtime-details > div { min-width: 120px; }
+  .information-jobs-table-wrap { margin-left: 0; }
+}

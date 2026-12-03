@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+.DS_Store
+
+/postgres/
+/output/
+/tmp/
+
+/data/project-logos/

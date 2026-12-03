@@ -1,0 +1,142 @@
+.project-pool-configuration-page { min-width: 0; color: #292926; }
+.project-pool-configuration-page > .project-pool-configuration-header { margin-bottom: 20px; align-items: center; }
+.project-pool-configuration-header > div:first-child { min-width: 0; }
+.project-pool-configuration-header .project-pool-config-eyebrow { margin: 0 0 5px; color: #777671; font-size: 10px; font-weight: 700; letter-spacing: .13em; }
+.project-pool-configuration-header h1 { margin: 0; }
+
+.project-pool-config-overview { min-width: 0; margin-bottom: 16px; padding: 18px; display: grid; grid-template-columns: minmax(220px, .8fr) minmax(0, 2.2fr); align-items: stretch; gap: 16px; border: 1px solid #e4e2dc; border-radius: 9px; background: #f7f6f3; }
+.project-pool-config-overview-intro { min-width: 0; display: grid; grid-template-columns: 38px minmax(0, 1fr); align-content: center; align-items: start; column-gap: 11px; }
+.project-pool-config-overview-mark { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid #d9e5da; border-radius: 8px; color: #49664e; background: #eff5ef; }
+.project-pool-config-overview-intro > div { min-width: 0; }
+.project-pool-config-overview-kicker { margin: 1px 0 5px; color: #777671; font-size: 9px; font-weight: 700; letter-spacing: .1em; }
+.project-pool-config-overview-intro h2 { margin: 0; color: #292926; font-family: 'Outfit Variable', 'DM Sans Variable', sans-serif; font-size: 18px; font-weight: 500; letter-spacing: -.02em; }
+.project-pool-config-overview-intro > div > p:last-child { margin: 4px 0 0; color: #777671; font-size: 11px; line-height: 1.5; }
+.project-pool-config-checked { grid-column: 2; margin-top: 12px; display: inline-flex; align-items: center; gap: 5px; color: #777671; font-size: 10px; }
+.project-pool-config-metrics { min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.project-pool-config-metric { min-width: 0; min-height: 92px; padding: 12px 11px; display: flex; align-items: flex-start; gap: 9px; border: 1px solid #e8e6e0; border-radius: 7px; background: #fff; }
+.project-pool-config-metric.is-accent { border-color: #dbe6dc; background: #fbfdfb; }
+.project-pool-config-metric-icon { width: 27px; height: 27px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e8e6e0; border-radius: 6px; color: #686762; background: #faf9f7; }
+.project-pool-config-metric.is-accent .project-pool-config-metric-icon { border-color: #dbe6dc; color: #49664e; background: #eff5ef; }
+.project-pool-config-metric-copy { min-width: 0; display: grid; align-content: start; gap: 3px; }
+.project-pool-config-metric-copy > span { overflow: hidden; color: #777671; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-config-metric-copy > strong { color: #292926; font-family: 'Outfit Variable', 'DM Sans Variable', sans-serif; font-size: 22px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.project-pool-config-metric-copy > small { overflow: hidden; color: #8a8983; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+
+.project-pool-config-main-grid { min-width: 0; margin-bottom: 16px; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(290px, .9fr); align-items: start; gap: 14px; }
+.project-pool-config-panel { min-width: 0; overflow: hidden; border: 1px solid #e5e4e0; border-radius: 8px; background: #fff; }
+.project-pool-config-panel-heading { min-height: 62px; padding: 11px 15px; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid #eeedea; }
+.project-pool-config-panel-heading > div { min-width: 0; display: flex; align-items: center; gap: 10px; }
+.project-pool-config-panel-icon { width: 30px; height: 30px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e7e5df; border-radius: 7px; color: #686762; background: #faf9f7; }
+.project-pool-config-panel-icon.is-running { border-color: #dbe6dc; color: #49664e; background: #eff5ef; }
+.project-pool-config-panel-heading h2 { margin: 0; color: #34332f; font-size: 13px; font-weight: 600; }
+.project-pool-config-panel-heading p { margin: 3px 0 0; color: #85847e; font-size: 10px; line-height: 1.4; }
+.project-pool-config-count { min-width: 25px; min-height: 23px; padding: 0 7px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #e8e6e0; border-radius: 5px; color: #686762; background: #faf9f7; font-size: 10px; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.project-pool-config-scan-warning { margin: 12px 14px 0; padding: 9px 10px; display: flex; align-items: flex-start; gap: 8px; border: 1px solid #eadfbe; border-radius: 6px; color: #765c24; background: #fffaf0; font-size: 10px; line-height: 1.5; }
+.project-pool-config-scan-warning > svg { flex: 0 0 auto; margin-top: 1px; }
+.project-pool-config-empty { min-height: 182px; padding: 24px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: #777671; text-align: center; }
+.project-pool-config-empty > span { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid #e8e6e0; border-radius: 8px; color: #777671; background: #faf9f7; }
+.project-pool-config-empty > strong { color: #4b4a45; font-size: 12px; font-weight: 600; }
+.project-pool-config-empty > small { max-width: 310px; color: #85847e; font-size: 10px; line-height: 1.55; }
+.project-pool-config-server-list, .project-pool-running-list, .project-pool-build-list { min-width: 0; }
+.project-pool-running-row { min-width: 0; min-height: 72px; padding: 11px 13px; display: grid; grid-template-columns: minmax(145px, 1.2fr) minmax(115px, .9fr) minmax(110px, .8fr) 30px; align-items: center; gap: 11px; border-bottom: 1px solid #f0efec; transition: background-color 140ms ease; }
+.project-pool-running-row:last-child { border-bottom: 0; }
+.project-pool-running-row:hover { background: #fbfaf8; }
+.project-pool-running-project { min-width: 0; display: flex; align-items: center; gap: 9px; }
+.project-pool-running-project-icon { width: 30px; height: 30px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #dbe6dc; border-radius: 7px; color: #49664e; background: #eff5ef; }
+.project-pool-running-project > div { min-width: 0; display: grid; gap: 4px; }
+.project-pool-running-project > div > strong { overflow: hidden; color: #34332f; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-running-project > div > a { width: fit-content; max-width: 100%; display: inline-flex; align-items: center; gap: 4px; overflow: hidden; color: #49664e; font-size: 10px; text-decoration: none; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-running-project > div > a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.project-pool-running-project > div > a > svg { flex: 0 0 auto; }
+.project-pool-running-no-domain { color: #92918b; font-size: 10px; }
+.project-pool-running-server { min-width: 0; display: flex; align-items: center; gap: 7px; color: #85847e; }
+.project-pool-running-server > svg { flex: 0 0 auto; }
+.project-pool-running-server > span { min-width: 0; display: grid; gap: 3px; }
+.project-pool-running-server > span > strong { overflow: hidden; color: #4c4b46; font-size: 10px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-running-server > span > small { overflow: hidden; color: #85847e; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-running-containers { min-width: 0; display: grid; gap: 4px; }
+.project-pool-running-state { display: inline-flex; align-items: center; gap: 5px; color: #49664e; font-size: 10px; font-weight: 600; white-space: nowrap; }
+.project-pool-running-state > i { width: 6px; height: 6px; flex: 0 0 auto; border-radius: 50%; background: #58815e; box-shadow: 0 0 0 3px #edf4ed; }
+.project-pool-running-containers > small { min-width: 0; overflow: hidden; color: #85847e; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-running-open { width: 30px !important; height: 30px !important; border-color: #eeedea !important; }
+
+.project-pool-config-server-row { min-width: 0; min-height: 62px; padding: 10px 14px; display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; align-items: center; gap: 9px; border-bottom: 1px solid #f0efec; }
+.project-pool-config-server-row:last-child { border-bottom: 0; }
+.project-pool-config-server-icon, .project-pool-build-server-icon { width: 29px; height: 29px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e8e6e0; border-radius: 7px; color: #777671; background: #faf9f7; }
+.project-pool-config-server-icon.is-active { border-color: #dbe6dc; color: #49664e; background: #eff5ef; }
+.project-pool-config-server-copy { min-width: 0; display: grid; gap: 3px; }
+.project-pool-config-server-copy > strong { overflow: hidden; color: #34332f; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-config-server-copy > small { overflow: hidden; color: #85847e; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-config-server-copy > .project-pool-config-server-detail { color: #a16c28; }
+.project-pool-swarm-status { min-height: 22px; padding: 0 7px; display: inline-flex; align-items: center; justify-content: center; gap: 4px; border: 1px solid #e5e4e0; border-radius: 5px; color: #686762; background: #faf9f7; font-size: 9px; font-weight: 600; white-space: nowrap; }
+.project-pool-swarm-status.is-active { border-color: #d7e7dc; color: #386f50; background: #f4faf5; }
+.project-pool-swarm-status.is-inactive { border-color: #eadbb5; color: #795b20; background: #fffaf0; }
+.project-pool-swarm-status.is-unavailable { border-color: #efdbd8; color: #99534a; background: #fff7f6; }
+
+.project-pool-config-build { margin-bottom: 20px; }
+.project-pool-build-row { min-width: 0; min-height: 66px; padding: 10px 15px; display: grid; grid-template-columns: minmax(180px, .8fr) minmax(260px, 1.2fr); align-items: center; gap: 18px; border-bottom: 1px solid #f0efec; }
+.project-pool-build-row:last-child { border-bottom: 0; }
+.project-pool-build-server { min-width: 0; display: flex; align-items: center; gap: 9px; }
+.project-pool-build-server > span:last-child { min-width: 0; display: grid; gap: 3px; }
+.project-pool-build-server strong { overflow: hidden; color: #34332f; font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-build-server small { overflow: hidden; color: #85847e; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-build-location, .project-pool-build-form { min-width: 0; display: flex; align-items: center; gap: 7px; }
+.project-pool-build-location > code { min-width: 0; overflow: hidden; flex: 1; padding: 8px 10px; border: 1px solid #eeedea; border-radius: 5px; color: #5e5d58; background: #faf9f7; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.project-pool-build-location > code:not([title="Not configured"]) { color: #34332f; }
+.project-pool-build-action { width: 34px; height: 34px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #e3e2de; border-radius: 6px; color: #62615c; background: #fff; transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease; }
+.project-pool-build-action:hover:not(:disabled) { border-color: #c9c8c2; color: #252522; background: #f7f6f3; }
+.project-pool-build-action:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.project-pool-build-action:disabled { opacity: .65; cursor: wait; }
+.project-pool-build-action.is-save { border-color: #d7e7dc; color: #386f50; background: #f4faf5; }
+.project-pool-build-form input { width: auto; min-width: 0; height: 36px; padding: 0 10px; flex: 1 1 0; border: 1px solid #d9d8d3; border-radius: 5px; color: #34332f; background: #fff; font: inherit; font-size: 11px; }
+.project-pool-build-form input:focus { border-color: #55544f; outline: none; box-shadow: 0 0 0 2px #19191810; }
+.project-pool-build-form input::placeholder { color: #777671; }
+.project-pool-config-load-error { min-height: 110px; padding: 18px; display: flex; align-items: center; gap: 9px; border: 1px solid #efdbd8; border-radius: 8px; color: #99534a; background: #fff7f6; font-size: 12px; }
+.project-pool-config-load-error > svg { flex: 0 0 auto; }
+.project-pool-config-load-error > span { flex: 1; }
+
+@media (max-width: 1180px) {
+  .project-pool-config-overview { grid-template-columns: 1fr; }
+  .project-pool-config-overview-intro { grid-template-columns: 38px minmax(0, 1fr) auto; align-items: center; }
+  .project-pool-config-checked { grid-column: 3; grid-row: 1; margin: 0; }
+  .project-pool-config-main-grid { grid-template-columns: minmax(0, 1.35fr) minmax(270px, .9fr); }
+  .project-pool-config-metric { min-height: 82px; }
+}
+@media (max-width: 900px) {
+  .project-pool-config-main-grid { grid-template-columns: minmax(0, 1fr); }
+  .project-pool-config-servers .project-pool-config-server-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-pool-config-servers .project-pool-config-server-row:nth-child(odd) { border-right: 1px solid #f0efec; }
+  .project-pool-config-servers .project-pool-config-server-row:last-child { border-bottom: 0; }
+}
+@media (max-width: 680px) {
+  .project-pool-configuration-page > .project-pool-configuration-header { align-items: flex-start; flex-wrap: wrap; }
+  .project-pool-configuration-header > div:first-child { flex: 1 1 100%; }
+  .project-pool-config-overview { padding: 13px; gap: 13px; }
+  .project-pool-config-overview-intro { grid-template-columns: 34px minmax(0, 1fr); }
+  .project-pool-config-overview-mark { width: 34px; height: 34px; }
+  .project-pool-config-overview-intro h2 { font-size: 16px; }
+  .project-pool-config-checked { grid-column: 2; grid-row: 2; margin-top: 7px; }
+  .project-pool-config-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+  .project-pool-config-metric { min-height: 75px; padding: 9px; gap: 7px; }
+  .project-pool-config-metric-icon { width: 24px; height: 24px; }
+  .project-pool-config-metric-copy > strong { font-size: 19px; }
+  .project-pool-config-server-row { padding-right: 10px; padding-left: 10px; grid-template-columns: 27px minmax(0, 1fr) auto; gap: 7px; }
+  .project-pool-config-server-icon { width: 27px; height: 27px; }
+  .project-pool-config-server-copy > .project-pool-config-server-detail { display: none; }
+  .project-pool-running-row { grid-template-columns: minmax(0, 1fr) auto 30px; gap: 8px; }
+  .project-pool-running-project { grid-column: 1; }
+  .project-pool-running-server { grid-column: 1; padding-left: 39px; }
+  .project-pool-running-containers { grid-column: 2; grid-row: 1 / span 2; }
+  .project-pool-running-open { grid-column: 3; grid-row: 1 / span 2; }
+  .project-pool-build-row { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+}
+@media (max-width: 480px) {
+  .project-pool-config-servers .project-pool-config-server-list { grid-template-columns: minmax(0, 1fr); }
+  .project-pool-config-servers .project-pool-config-server-row:nth-child(odd) { border-right: 0; }
+  .project-pool-config-panel-heading { padding-right: 11px; padding-left: 11px; }
+  .project-pool-config-panel-heading p { max-width: 230px; }
+  .project-pool-running-row { padding-right: 10px; padding-left: 10px; }
+  .project-pool-running-project > div > strong { max-width: 45vw; }
+  .project-pool-running-containers { max-width: 100px; }
+  .project-pool-build-form input { font-size: 10px; }
+}
