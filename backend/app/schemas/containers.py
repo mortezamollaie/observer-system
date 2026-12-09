@@ -15,6 +15,7 @@ class ContainerServerResponse(BaseModel):
     sync_last_success_at: datetime | None
     sync_error: str
     can_view_logs: bool
+    can_open_terminal: bool
 
 
 class ContainerInfoResponse(BaseModel):

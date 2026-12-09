@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Box, ChevronLeft, ChevronRight, RefreshCw, ScrollText, Server, X } from 'lucide-react'
+import { Box, ChevronLeft, ChevronRight, RefreshCw, ScrollText, Server, SquareTerminal, X } from 'lucide-react'
 import toast from 'react-hot-toast'
 import CustomSelect from '../../components/ui/CustomSelect.jsx'
 import { LoadingSpinner, LoadingState } from '../../components/ui/LoadingSpinner.jsx'
@@ -211,7 +211,9 @@ export default function ContainersPage({ onNavigate, onSessionExpired }) {
           <table className="containers-table">
             <thead><tr><th scope="col">Container</th><th scope="col">Server</th><th scope="col">Image</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead>
             <tbody>{containers.map((container) => {
-              const canViewLogs = data.servers.find((server) => server.id === container.server_id)?.can_view_logs
+              const containerServer = data.servers.find((server) => server.id === container.server_id)
+              const canViewLogs = containerServer?.can_view_logs
+              const canOpenTerminal = containerServer?.can_open_terminal && (container.state || '').toLowerCase() === 'running'
               return <tr key={container.id}>
                 <td><strong className="containers-name" title={container.name}>{container.name || 'Unnamed container'}</strong></td>
                 <td><span className="containers-server-name"><Server size={13} aria-hidden="true" />{container.server_name}</span><small className="containers-server-address">{container.server_address}</small></td>
@@ -219,6 +221,7 @@ export default function ContainersPage({ onNavigate, onSessionExpired }) {
                 <td><ContainerStatus state={container.state} status={container.status} /></td>
                 <td className="containers-actions-cell"><div className="containers-row-actions">
                   <button className="containers-logs-button" type="button" disabled={!canViewLogs} onClick={() => onNavigate?.(`/containers/${container.server_id}/${encodeURIComponent(container.container_id)}/logs`)} aria-label={`View live logs for ${container.name || 'container'}`} title={canViewLogs ? 'View live container logs' : 'Container logs require the Maintainer role'}><ScrollText size={13} aria-hidden="true" /><span>Logs</span></button>
+                  <button className="containers-logs-button" type="button" disabled={!canOpenTerminal} onClick={() => onNavigate?.(`/containers/${container.server_id}/${encodeURIComponent(container.container_id)}/terminal`)} aria-label={`Open terminal for ${container.name || 'container'}`} title={canOpenTerminal ? 'Open an interactive shell in this container' : (container.state || '').toLowerCase() === 'running' ? 'Container terminal requires the Maintainer role' : 'Start the container to open a terminal'}><SquareTerminal size={13} aria-hidden="true" /><span>Terminal</span></button>
                 </div></td>
               </tr>
             })}</tbody>

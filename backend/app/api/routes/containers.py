@@ -14,6 +14,7 @@ from app.schemas.containers import (
     ContainerServerResponse,
 )
 from app.services.access.features import container_permission_key, feature_permission_values
+from app.services.access.servers import can_access_server
 from app.services.servers.checks import check_server_connection
 
 router = APIRouter(prefix="/api/v1/containers", tags=["containers"])
@@ -30,6 +31,8 @@ def serialize_server(server: MonitoredServer, user: User, database: Session) -> 
         sync_last_success_at=server.container_sync_last_success_at,
         sync_error=server.container_sync_error,
         can_view_logs=True,
+        # Matches the container terminal WebSocket, which needs Maintainer on the server.
+        can_open_terminal=can_access_server(user, server, "maintainer", database),
     )
 
 

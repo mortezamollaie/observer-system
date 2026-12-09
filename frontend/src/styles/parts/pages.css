@@ -268,7 +268,7 @@
 .containers-image-cell .containers-data-value { width: 100%; max-width: 195px; margin-inline: auto; overflow: hidden; display: block; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
 .containers-actions-cell { text-align: center; vertical-align: middle !important; }
 .containers-row-actions { display: flex; justify-content: center; align-items: center; gap: 5px; }
-.containers-logs-button { min-height: 29px; margin-inline: auto; padding: 0 8px; display: inline-flex; justify-content: center; align-items: center; gap: 5px; border: 1px solid #dcdad5; border-radius: 5px; color: #383834; background: #fff; font-size: 10px; font-weight: 600; cursor: pointer; transition: background-color 140ms ease, border-color 140ms ease; }
+.containers-logs-button { min-height: 29px; padding: 0 8px; display: inline-flex; justify-content: center; align-items: center; gap: 5px; border: 1px solid #dcdad5; border-radius: 5px; color: #383834; background: #fff; font-size: 10px; font-weight: 600; cursor: pointer; transition: background-color 140ms ease, border-color 140ms ease; }
 .containers-logs-button:hover { border-color: #b9b7b1; background: #f8f7f5; }
 .containers-logs-button:disabled { opacity: .48; cursor: not-allowed; }
 .containers-logs-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
